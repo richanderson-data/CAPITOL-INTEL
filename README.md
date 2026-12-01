@@ -46,8 +46,6 @@ The built-in **public news service** aggregates BBC Business, CNBC, NPR Business
 
 **ARGUS maintenance** in Research jobs owns the update schedule. Automatic updates are off by default. Once enabled, the running local server refreshes active watches daily and runs evidence audits and available project tests weekly. **Run checks** runs the audit on demand without enabling the schedule. Existing research and watch history are retained locally. Evidence packets are compressed in `data/argus-jobs.sqlite3`, and new evidence writes are limited by a 20 GB budget for the project's `data` directory.
 
-ARGUS can compare publicly traded stocks reported by members whose principal campaign committees received a direct contribution from AIPAC PAC in the 2023–24 FEC data. It uses positive, itemized 24K rows for committee C00797670 with blank memo fields, counting distinct reporting members per stock and preserving the underlying purchase and sale rows. The comparison uses the local House and FEC snapshots. Rebuild the FEC slice from the cached 2024 FEC archives with `PYTHONPATH=backend .venv/bin/python -m app.fec_archive`.
-
 In ARGUS, open **Research jobs** and run the crypto disclosure review. It groups searchable transactions filed under the House crypto code (CT) by reporting member. The brief records archive coverage, purchase and sale row counts, and citations. The job runs without Ollama and saves one brief per archive version in `data/argus-jobs.sqlite3`. The local server can finish a queued review after the tab closes. Completed briefs are available in the same panel after a restart.
 
 ## THREAD Investigation Board
