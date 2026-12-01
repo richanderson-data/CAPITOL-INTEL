@@ -1,0 +1,1293 @@
+{
+  "month": "2025-07",
+  "index_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025FD.zip",
+  "index_sha256": "929e206902a8fc4f05a70bf1b700eb7e4b425d80847f849e962e78b3807e1403",
+  "entries": [
+    {
+      "filing_id": "20030778",
+      "name": "Scott Scott Franklin",
+      "district": "FL18",
+      "filed": "2025-07-31",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030778.pdf",
+      "sha256": "63d2c5421ddba97c80d5e8be953416970d4f10962d061469fb49194159343e08",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030778",
+        "member_name": "Hon. Scott Scott Franklin",
+        "state_district": "FL18",
+        "signed_date": "2025-07-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030778.pdf",
+        "source_sha256": "63d2c5421ddba97c80d5e8be953416970d4f10962d061469fb49194159343e08",
+        "raw_filename": "house-2025-20030778.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "United Parcel Service, Inc. Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "UPS",
+            "action": "Sale",
+            "trade_date": "2025-07-22",
+            "notification_date": "2025-07-23",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: Fidelity Roth IRA"
+          },
+          {
+            "row_number": 2,
+            "owner_code": "SP",
+            "asset_name": "United Parcel Service, Inc. Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "UPS",
+            "action": "Sale",
+            "trade_date": "2025-07-22",
+            "notification_date": "2025-07-23",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: Fidelity Roth IRA"
+          },
+          {
+            "row_number": 3,
+            "owner_code": null,
+            "asset_name": "United Parcel Service, Inc. Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "UPS",
+            "action": "Sale",
+            "trade_date": "2025-07-22",
+            "notification_date": "2025-07-23",
+            "amount_min_usd": 50001,
+            "amount_max_usd": 100000,
+            "description": null,
+            "comments": "Subholding: Fidelity Traditional IRA"
+          }
+        ],
+        "transaction_count": 3
+      }
+    },
+    {
+      "filing_id": "20030742",
+      "name": "Max Miller",
+      "district": "OH07",
+      "filed": "2025-07-27",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030742.pdf",
+      "sha256": "de4b610bbb0f381a10536712b781dc604769023d6c19de58751f291d1f59b7d6",
+      "status": "Needs review",
+      "reason": "Table layout requires review"
+    },
+    {
+      "filing_id": "20030730",
+      "name": "Robert E. Latta",
+      "district": "OH05",
+      "filed": "2025-07-25",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030730.pdf",
+      "sha256": "7b8617f309ae3defa9909a0c9b78fa739f4686d4e709553822d832e22124e5e5",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030730",
+        "member_name": "Hon. Robert E. Latta",
+        "state_district": "OH05",
+        "signed_date": "2025-07-25",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030730.pdf",
+        "source_sha256": "7b8617f309ae3defa9909a0c9b78fa739f4686d4e709553822d832e22124e5e5",
+        "raw_filename": "house-2025-20030730.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": "SP",
+            "asset_name": "Farmers & Merchants Bancorp, Inc.",
+            "asset_type_code": "ST",
+            "ticker": "FMAO",
+            "action": "Purchase",
+            "trade_date": "2025-07-20",
+            "notification_date": "2025-07-21",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": "Dividend reinvestment",
+            "comments": "Dividend reinvestment"
+          }
+        ],
+        "transaction_count": 1
+      }
+    },
+    {
+      "filing_id": "20030600",
+      "name": "Debbie Wasserman Schultz",
+      "district": "FL25",
+      "filed": "2025-07-25",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030600.pdf",
+      "sha256": "de79a0067462f827a82c0d72f67fe7a4d8b150f47184ca484f2d8e9ca4af8bb3",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030600",
+        "member_name": "Hon. Debbie Wasserman Schultz",
+        "state_district": "FL25",
+        "signed_date": "2025-07-25",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030600.pdf",
+        "source_sha256": "de79a0067462f827a82c0d72f67fe7a4d8b150f47184ca484f2d8e9ca4af8bb3",
+        "raw_filename": "house-2025-20030600.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": "DC",
+            "asset_name": "AngioDynamics, Inc. - Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "ANGO",
+            "action": "Purchase",
+            "trade_date": "2025-06-27",
+            "notification_date": "2025-06-28",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": null
+          },
+          {
+            "row_number": 2,
+            "owner_code": null,
+            "asset_name": "AngioDynamics, Inc. - Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "ANGO",
+            "action": "Sale",
+            "trade_date": "2025-07-16",
+            "notification_date": "2025-07-16",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": null
+          },
+          {
+            "row_number": 3,
+            "owner_code": "DC",
+            "asset_name": "ViaSat, Inc. - Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "VSAT",
+            "action": "Sale",
+            "trade_date": "2025-07-18",
+            "notification_date": "2025-07-18",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": null
+          }
+        ],
+        "transaction_count": 3
+      }
+    },
+    {
+      "filing_id": "9115549",
+      "name": "Adrian Smith",
+      "district": "NE03",
+      "filed": "2025-07-24",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115549.pdf",
+      "sha256": "cb4956f25f93be24ba5cb07355b879d12aa0d156749927c3cdfc75cbc4e34ee4",
+      "status": "Needs review",
+      "reason": "Scanned PDF requires transcription"
+    },
+    {
+      "filing_id": "20030551",
+      "name": "James French Hill",
+      "district": "AR02",
+      "filed": "2025-07-24",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030551.pdf",
+      "sha256": "9eb34e7aa3040a474be7189f56db6035a495e4659640c0051ee2cbddee0f70eb",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    },
+    {
+      "filing_id": "9115546",
+      "name": "Harold Dallas Rogers",
+      "district": "KY05",
+      "filed": "2025-07-23",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115546.pdf",
+      "sha256": "2f782e947e76d04164da93805c01307820d5b23f15c0c815d60821b648e487b1",
+      "status": "Needs review",
+      "reason": "Scanned PDF requires transcription"
+    },
+    {
+      "filing_id": "20030714",
+      "name": "August Lee Pfluger II",
+      "district": "TX11",
+      "filed": "2025-07-23",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030714.pdf",
+      "sha256": "cff46883fad5c0552e16b40351955be81c65487f99446d7cb5b4493810c6c0b2",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030714",
+        "member_name": "Hon. August Lee Pfluger II",
+        "state_district": "TX11",
+        "signed_date": "2025-07-23",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030714.pdf",
+        "source_sha256": "cff46883fad5c0552e16b40351955be81c65487f99446d7cb5b4493810c6c0b2",
+        "raw_filename": "house-2025-20030714.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "Liberty Media Corporation - Series C Liberty Live Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "LLYVK",
+            "action": "Sale",
+            "trade_date": "2025-07-01",
+            "notification_date": "2025-07-11",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: Roth IRA"
+          },
+          {
+            "row_number": 2,
+            "owner_code": null,
+            "asset_name": "SiriusXM Holdings Inc. - Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "SIRI",
+            "action": "Sale",
+            "trade_date": "2025-07-01",
+            "notification_date": "2025-07-11",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: Roth IRA"
+          },
+          {
+            "row_number": 3,
+            "owner_code": null,
+            "asset_name": "Walt Disney Company",
+            "asset_type_code": "ST",
+            "ticker": "DIS",
+            "action": "Sale",
+            "trade_date": "2025-07-01",
+            "notification_date": "2025-07-11",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: Roth IRA"
+          }
+        ],
+        "transaction_count": 3
+      }
+    },
+    {
+      "filing_id": "20030711",
+      "name": "Marjorie Taylor Greene",
+      "district": "GA14",
+      "filed": "2025-07-22",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030711.pdf",
+      "sha256": "1410096be0e3c444643f0dd4f3d0a0d62142435ae5772f49e7754bcb5d929d71",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030711",
+        "member_name": "Hon. Marjorie Taylor Greene",
+        "state_district": "GA14",
+        "signed_date": "2025-07-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030711.pdf",
+        "source_sha256": "1410096be0e3c444643f0dd4f3d0a0d62142435ae5772f49e7754bcb5d929d71",
+        "raw_filename": "house-2025-20030711.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "Palantir Technologies Inc. - Class A Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "PLTR",
+            "action": "Purchase",
+            "trade_date": "2025-07-15",
+            "notification_date": "2025-07-16",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": null
+          },
+          {
+            "row_number": 2,
+            "owner_code": null,
+            "asset_name": "Pepsico, Inc.",
+            "asset_type_code": "ST",
+            "ticker": "PEP",
+            "action": "Purchase",
+            "trade_date": "2025-07-15",
+            "notification_date": "2025-07-16",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": null
+          },
+          {
+            "row_number": 3,
+            "owner_code": null,
+            "asset_name": "US Treasury Bill",
+            "asset_type_code": "GS",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-07-15",
+            "notification_date": "2025-07-16",
+            "amount_min_usd": 100001,
+            "amount_max_usd": 250000,
+            "description": null,
+            "comments": null
+          },
+          {
+            "row_number": 4,
+            "owner_code": null,
+            "asset_name": "US Treasury Bill",
+            "asset_type_code": "GS",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-07-15",
+            "notification_date": "2025-07-16",
+            "amount_min_usd": 100001,
+            "amount_max_usd": 250000,
+            "description": null,
+            "comments": null
+          },
+          {
+            "row_number": 5,
+            "owner_code": null,
+            "asset_name": "US Treasury Bill",
+            "asset_type_code": "GS",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-07-14",
+            "notification_date": "2025-07-15",
+            "amount_min_usd": 100001,
+            "amount_max_usd": 250000,
+            "description": null,
+            "comments": null
+          }
+        ],
+        "transaction_count": 5
+      }
+    },
+    {
+      "filing_id": "20030692",
+      "name": "Michael A. Collins Jr",
+      "district": "GA10",
+      "filed": "2025-07-19",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030692.pdf",
+      "sha256": "b298be120438394bff734402a6a64ceba213bfea673925ebf5c8949f23b6b479",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030692",
+        "member_name": "Hon. Michael A. Collins Jr",
+        "state_district": "GA10",
+        "signed_date": "2025-07-19",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030692.pdf",
+        "source_sha256": "b298be120438394bff734402a6a64ceba213bfea673925ebf5c8949f23b6b479",
+        "raw_filename": "house-2025-20030692.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "Ethereum Crypto currency",
+            "asset_type_code": "CT",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-07-08",
+            "notification_date": "2025-07-08",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": null
+          }
+        ],
+        "transaction_count": 1
+      }
+    },
+    {
+      "filing_id": "20030619",
+      "name": "Suzan K. DelBene",
+      "district": "WA01",
+      "filed": "2025-07-17",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030619.pdf",
+      "sha256": "65c45693b6314cbe584142666853dd07941a8b39b38bb69fff4a00f43e3b1a48",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030619",
+        "member_name": "Hon. Suzan K. DelBene",
+        "state_district": "WA01",
+        "signed_date": "2025-07-17",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030619.pdf",
+        "source_sha256": "65c45693b6314cbe584142666853dd07941a8b39b38bb69fff4a00f43e3b1a48",
+        "raw_filename": "house-2025-20030619.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": "JT",
+            "asset_name": "Florida Dev Fin Corp Healthcare Facs Rev 4.00 % Due Nov 15, 2035",
+            "asset_type_code": "GS",
+            "ticker": null,
+            "action": "Sale",
+            "trade_date": "2025-06-18",
+            "notification_date": "2025-06-18",
+            "amount_min_usd": 250001,
+            "amount_max_usd": 500000,
+            "description": null,
+            "comments": null
+          },
+          {
+            "row_number": 2,
+            "owner_code": "JT",
+            "asset_name": "University Kans Hos 4%36 SYST HLTH Due 03/01/36",
+            "asset_type_code": "GS",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-06-18",
+            "notification_date": "2025-06-18",
+            "amount_min_usd": 250001,
+            "amount_max_usd": 500000,
+            "description": null,
+            "comments": null
+          }
+        ],
+        "transaction_count": 2
+      }
+    },
+    {
+      "filing_id": "20030673",
+      "name": "Greg Steube",
+      "district": "FL17",
+      "filed": "2025-07-16",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030673.pdf",
+      "sha256": "f326d0df94c79b1a6c54c7952ff677015323dfb9b379b0c40925f79b46738d73",
+      "status": "Needs review",
+      "reason": "Ambiguous transaction fields"
+    },
+    {
+      "filing_id": "20030671",
+      "name": "Thomas H. Kean Jr",
+      "district": "NJ07",
+      "filed": "2025-07-16",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030671.pdf",
+      "sha256": "f41dcb619828af6a8691c53d59284fdb1825202975dd077b2df812cb5c905a6e",
+      "status": "Needs review",
+      "reason": "Table layout requires review"
+    },
+    {
+      "filing_id": "20030663",
+      "name": "Scott H. Peters",
+      "district": "CA50",
+      "filed": "2025-07-16",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030663.pdf",
+      "sha256": "1304496f94c11edd3fcecb0219f82aeac406becf661af8e9f1b4a3f89ab6bdd5",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    },
+    {
+      "filing_id": "20030621",
+      "name": "Josh Gottheimer",
+      "district": "NJ05",
+      "filed": "2025-07-16",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030621.pdf",
+      "sha256": "449423de7c5aa79debf7497a1a2ff704a1652806fecb36d7d4800212f63a12e1",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    },
+    {
+      "filing_id": "20030579",
+      "name": "Mark Dr Green",
+      "district": "TN07",
+      "filed": "2025-07-16",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030579.pdf",
+      "sha256": "ec9da74da27feebe1f973c3c1471cee6ea1a822b71dfcdc79e74f8e4bb1b6a63",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030579",
+        "member_name": "Hon. Mark Dr Green",
+        "state_district": "TN07",
+        "signed_date": "2025-07-16",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030579.pdf",
+        "source_sha256": "ec9da74da27feebe1f973c3c1471cee6ea1a822b71dfcdc79e74f8e4bb1b6a63",
+        "raw_filename": "house-2025-20030579.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": "JT",
+            "asset_name": "OUNZ Van Eck Gold Trust ETF",
+            "asset_type_code": "OT",
+            "ticker": null,
+            "action": "Sale",
+            "trade_date": "2025-06-24",
+            "notification_date": "2025-06-30",
+            "amount_min_usd": 50001,
+            "amount_max_usd": 100000,
+            "description": "sale of ETF exchange traded fund",
+            "comments": "Subholding: Equitable Advisors Investment Account"
+          }
+        ],
+        "transaction_count": 1
+      }
+    },
+    {
+      "filing_id": "20030608",
+      "name": "Richard W. Allen",
+      "district": "GA12",
+      "filed": "2025-07-15",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030608.pdf",
+      "sha256": "58dc75724097e76b01cc2569b11af66df692dcf5773934155da0459d6ded7b85",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030608",
+        "member_name": "Hon. Richard W. Allen",
+        "state_district": "GA12",
+        "signed_date": "2025-07-15",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030608.pdf",
+        "source_sha256": "58dc75724097e76b01cc2569b11af66df692dcf5773934155da0459d6ded7b85",
+        "raw_filename": "house-2025-20030608.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": "SP",
+            "asset_name": "Intuit Inc. - Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "INTU",
+            "action": "Purchase",
+            "trade_date": "2025-06-20",
+            "notification_date": "2025-07-03",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: R.W. Allen & Associates, Inc."
+          }
+        ],
+        "transaction_count": 1
+      }
+    },
+    {
+      "filing_id": "20030670",
+      "name": "Scott Scott Franklin",
+      "district": "FL18",
+      "filed": "2025-07-14",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030670.pdf",
+      "sha256": "83c67c600596239235515f1634e8f68e21d638f246dee9d069736cdd64ac9eef",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    },
+    {
+      "filing_id": "20030647",
+      "name": "Julie Johnson",
+      "district": "TX32",
+      "filed": "2025-07-14",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030647.pdf",
+      "sha256": "c238d151a21b6077fef6d53db9ddbbeddd57819ccfbd13ea0c6cd13b5b2b41f6",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030647",
+        "member_name": "Hon. Julie Johnson",
+        "state_district": "TX32",
+        "signed_date": "2025-07-14",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030647.pdf",
+        "source_sha256": "c238d151a21b6077fef6d53db9ddbbeddd57819ccfbd13ea0c6cd13b5b2b41f6",
+        "raw_filename": "house-2025-20030647.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": "JT",
+            "asset_name": "3M Company Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "MMM",
+            "action": "Purchase",
+            "trade_date": "2025-06-18",
+            "notification_date": "2025-07-08",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: Chase Brokerage Account (3935)"
+          },
+          {
+            "row_number": 2,
+            "owner_code": "JT",
+            "asset_name": "Merck & Company, Inc. Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "MRK",
+            "action": "Purchase",
+            "trade_date": "2025-06-13",
+            "notification_date": "2025-07-09",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: Chase Brokerage Account (3935)"
+          },
+          {
+            "row_number": 3,
+            "owner_code": "JT",
+            "asset_name": "Palantir Technologies Inc. - Class A Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "PLTR",
+            "action": "Sale",
+            "trade_date": "2025-06-30",
+            "notification_date": "2025-07-09",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: Merrill Lynch Tax Efficient Core"
+          }
+        ],
+        "transaction_count": 3
+      }
+    },
+    {
+      "filing_id": "20030599",
+      "name": "Jonathan Jackson",
+      "district": "IL01",
+      "filed": "2025-07-14",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030599.pdf",
+      "sha256": "51a86fbe6ab172da8eb86887977e60f25a645d97521aeda91e310ba8603624ff",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030599",
+        "member_name": "Hon. Jonathan Jackson",
+        "state_district": "IL01",
+        "signed_date": "2025-07-14",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030599.pdf",
+        "source_sha256": "51a86fbe6ab172da8eb86887977e60f25a645d97521aeda91e310ba8603624ff",
+        "raw_filename": "house-2025-20030599.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": "JT",
+            "asset_name": "Eli Lilly and Company Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "LLY",
+            "action": "Sale",
+            "trade_date": "2025-06-03",
+            "notification_date": "2025-07-02",
+            "amount_min_usd": 15001,
+            "amount_max_usd": 50000,
+            "description": null,
+            "comments": "Subholding: Morgan Stanley Trust Account"
+          },
+          {
+            "row_number": 2,
+            "owner_code": "JT",
+            "asset_name": "International Business Machines Corporation Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "IBM",
+            "action": "Purchase",
+            "trade_date": "2025-06-03",
+            "notification_date": "2025-07-02",
+            "amount_min_usd": 15001,
+            "amount_max_usd": 50000,
+            "description": null,
+            "comments": "Subholding: Morgan Stanley Trust Account"
+          }
+        ],
+        "transaction_count": 2
+      }
+    },
+    {
+      "filing_id": "20030641",
+      "name": "Brandon Gill",
+      "district": "TX26",
+      "filed": "2025-07-10",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030641.pdf",
+      "sha256": "b0631779886bafbdb29f7cefa6373c1426671a066a54084766944553d5332e2d",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    },
+    {
+      "filing_id": "20030634",
+      "name": "Gilbert Cisneros",
+      "district": "CA31",
+      "filed": "2025-07-10",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030634.pdf",
+      "sha256": "458b6892646cd05caa60a1b9f65ca5729b1c26e43caf12106d166a997664a166",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    },
+    {
+      "filing_id": "20030620",
+      "name": "John McGuire",
+      "district": "VA05",
+      "filed": "2025-07-10",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030620.pdf",
+      "sha256": "6d630ed0e93e52ebf18acb20cc467b7761f563e4607bd7e2cb9509b994671e36",
+      "status": "Needs review",
+      "reason": "Unparsed table text remains"
+    },
+    {
+      "filing_id": "20030558",
+      "name": "Susie Lee",
+      "district": "NV03",
+      "filed": "2025-07-10",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030558.pdf",
+      "sha256": "d25413487cbe9492c3581bbf58ecdc0a68f9ebd37cc9fe59f9ba43ae6c433c48",
+      "status": "Needs review",
+      "reason": "No transaction rows found"
+    },
+    {
+      "filing_id": "8221177",
+      "name": "Tony Wied",
+      "district": "WI08",
+      "filed": "2025-07-09",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221177.pdf",
+      "sha256": "eb2e3a232b1765870cd2ff584010479a1bc5e2142de352c79b7f5db41f3624de",
+      "status": "Needs review",
+      "reason": "Scanned PDF requires transcription"
+    },
+    {
+      "filing_id": "8221176",
+      "name": "Rohit Khanna",
+      "district": "CA17",
+      "filed": "2025-07-09",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221176.pdf",
+      "sha256": "3fa97844820d2f49dd5d4988c455d6e6f1004276916ce2ea24470fd27967a7f5",
+      "status": "Needs review",
+      "reason": "Scanned PDF requires transcription"
+    },
+    {
+      "filing_id": "20030646",
+      "name": "Cliff Bentz",
+      "district": "OR02",
+      "filed": "2025-07-09",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030646.pdf",
+      "sha256": "013033db1c931c47948eb0d2f60e1e7dfbeeb4eccfe03cb2afc2b90260830c21",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030646",
+        "member_name": "Hon. Cliff Bentz",
+        "state_district": "OR02",
+        "signed_date": "2025-07-09",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030646.pdf",
+        "source_sha256": "013033db1c931c47948eb0d2f60e1e7dfbeeb4eccfe03cb2afc2b90260830c21",
+        "raw_filename": "house-2025-20030646.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": "SP",
+            "asset_name": "Amgen Inc. - Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "AMGN",
+            "action": "Purchase",
+            "trade_date": "2025-06-06",
+            "notification_date": "2025-07-01",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: Charles Schwab SEP-IRA"
+          },
+          {
+            "row_number": 2,
+            "owner_code": "SP",
+            "asset_name": "Procter & Gamble Company",
+            "asset_type_code": "ST",
+            "ticker": "PG",
+            "action": "Purchase",
+            "trade_date": "2025-06-06",
+            "notification_date": "2025-07-01",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": null
+          }
+        ],
+        "transaction_count": 2
+      }
+    },
+    {
+      "filing_id": "20030639",
+      "name": "Mike Kelly",
+      "district": "PA16",
+      "filed": "2025-07-09",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030639.pdf",
+      "sha256": "c53ca2396dcda30c4858bc482bb51328ac0fbae15f93e9e9ac1ca1852ec79c59",
+      "status": "Needs review",
+      "reason": "Table layout requires review"
+    },
+    {
+      "filing_id": "20030637",
+      "name": "Tim Moore",
+      "district": "NC14",
+      "filed": "2025-07-09",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030637.pdf",
+      "sha256": "f98f9493950da452e189dac6c49d4ec9274b012a7cf378c2c63f346081415501",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    },
+    {
+      "filing_id": "20030630",
+      "name": "Nancy Pelosi",
+      "district": "CA11",
+      "filed": "2025-07-09",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030630.pdf",
+      "sha256": "d5e5acfb93b1e3fc8720212a4159927526039b57155f3e5a1a23ea297a4b79b6",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030630",
+        "member_name": "Hon. Nancy Pelosi",
+        "state_district": "CA11",
+        "signed_date": "2025-07-09",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030630.pdf",
+        "source_sha256": "d5e5acfb93b1e3fc8720212a4159927526039b57155f3e5a1a23ea297a4b79b6",
+        "raw_filename": "house-2025-20030630.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": "SP",
+            "asset_name": "Broadcom Inc. - Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "AVGO",
+            "action": "Purchase",
+            "trade_date": "2025-06-20",
+            "notification_date": "2025-06-20",
+            "amount_min_usd": 1000001,
+            "amount_max_usd": 5000000,
+            "description": "Exercised 200 call options purchased 6/24/24 (20,000 shares) at a strike price of $80 with an expiration date of 6/20/25.",
+            "comments": null
+          },
+          {
+            "row_number": 2,
+            "owner_code": "SP",
+            "asset_name": "Matthews International Mutual Fund",
+            "asset_type_code": "OT",
+            "ticker": null,
+            "action": "Sale",
+            "trade_date": "2025-06-20",
+            "notification_date": "2025-06-20",
+            "amount_min_usd": 15001,
+            "amount_max_usd": 50000,
+            "description": "Sale of 2,822 units.",
+            "comments": "Loss of $28,948 on sale."
+          }
+        ],
+        "transaction_count": 2
+      }
+    },
+    {
+      "filing_id": "20030635",
+      "name": "Rob Bresnahan",
+      "district": "PA08",
+      "filed": "2025-07-08",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030635.pdf",
+      "sha256": "7d4f556ad9b5fc324c609a587b82f781271caa83d4579e8f9d43a5d5f9fac06f",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    },
+    {
+      "filing_id": "20030632",
+      "name": "Earl Leroy Carter",
+      "district": "GA01",
+      "filed": "2025-07-08",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030632.pdf",
+      "sha256": "f4c5ca6adbd0a513ad93e72c28ae53f37b92c2e362fd4b76f7cc929f26bbeb4f",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030632",
+        "member_name": "Hon. Earl Leroy Carter",
+        "state_district": "GA01",
+        "signed_date": "2025-07-08",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030632.pdf",
+        "source_sha256": "f4c5ca6adbd0a513ad93e72c28ae53f37b92c2e362fd4b76f7cc929f26bbeb4f",
+        "raw_filename": "house-2025-20030632.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "US Treasury Bill",
+            "asset_type_code": "GS",
+            "ticker": null,
+            "action": "Sale",
+            "trade_date": "2025-06-17",
+            "notification_date": "2025-07-07",
+            "amount_min_usd": 1000001,
+            "amount_max_usd": 5000000,
+            "description": null,
+            "comments": "Subholding: Stifel"
+          },
+          {
+            "row_number": 2,
+            "owner_code": null,
+            "asset_name": "US Treasury Bill",
+            "asset_type_code": "GS",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-06-17",
+            "notification_date": "2025-07-07",
+            "amount_min_usd": 1000001,
+            "amount_max_usd": 5000000,
+            "description": null,
+            "comments": "Subholding: Stifel"
+          }
+        ],
+        "transaction_count": 2
+      }
+    },
+    {
+      "filing_id": "8221173",
+      "name": "Michael T. McCaul",
+      "district": "TX10",
+      "filed": "2025-07-07",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221173.pdf",
+      "sha256": "b5f8c596026c819d3df8a5fb038e5b3b165de44a9a4715bb5340fbd11f7421a8",
+      "status": "Needs review",
+      "reason": "Scanned PDF requires transcription"
+    },
+    {
+      "filing_id": "20030622",
+      "name": "Michael A. Collins Jr",
+      "district": "GA10",
+      "filed": "2025-07-07",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030622.pdf",
+      "sha256": "34e202263c71f50658dd20de4c251fc3f86c48f0f7714195bb64ab06a4c31b7c",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030622",
+        "member_name": "Hon. Michael A. Collins Jr",
+        "state_district": "GA10",
+        "signed_date": "2025-07-07",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030622.pdf",
+        "source_sha256": "34e202263c71f50658dd20de4c251fc3f86c48f0f7714195bb64ab06a4c31b7c",
+        "raw_filename": "house-2025-20030622.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "Ski Mask Dog",
+            "asset_type_code": "CT",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-06-20",
+            "notification_date": "2025-06-20",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": null
+          }
+        ],
+        "transaction_count": 1
+      }
+    },
+    {
+      "filing_id": "20030618",
+      "name": "Lloyd Doggett",
+      "district": "TX37",
+      "filed": "2025-07-07",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030618.pdf",
+      "sha256": "dcd4c02693bbdb76269f8c4c737206290c024f42015199a2cf2ff4f68c5e8b08",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030618",
+        "member_name": "Hon. Lloyd Doggett",
+        "state_district": "TX37",
+        "signed_date": "2025-07-07",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030618.pdf",
+        "source_sha256": "dcd4c02693bbdb76269f8c4c737206290c024f42015199a2cf2ff4f68c5e8b08",
+        "raw_filename": "house-2025-20030618.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "Home Depot, Inc.",
+            "asset_type_code": "ST",
+            "ticker": "HD",
+            "action": "Purchase",
+            "trade_date": "2025-06-18",
+            "notification_date": "2025-07-05",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": "Reinvest shares",
+            "comments": null
+          },
+          {
+            "row_number": 2,
+            "owner_code": null,
+            "asset_name": "International Business Machines Corporation Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "IBM",
+            "action": "Purchase",
+            "trade_date": "2025-06-10",
+            "notification_date": "2025-07-05",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": "Reinvest Shares",
+            "comments": null
+          },
+          {
+            "row_number": 3,
+            "owner_code": null,
+            "asset_name": "Johnson & Johnson Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "JNJ",
+            "action": "Purchase",
+            "trade_date": "2025-06-10",
+            "notification_date": "2025-07-05",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": "Reinvest Shares",
+            "comments": null
+          },
+          {
+            "row_number": 4,
+            "owner_code": null,
+            "asset_name": "PPG Industries, Inc. Common Stock",
+            "asset_type_code": "ST",
+            "ticker": "PPG",
+            "action": "Purchase",
+            "trade_date": "2025-06-12",
+            "notification_date": "2025-07-05",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": "Reinvest Shares",
+            "comments": null
+          }
+        ],
+        "transaction_count": 4
+      }
+    },
+    {
+      "filing_id": "20030611",
+      "name": "John W. Rose",
+      "district": "TN06",
+      "filed": "2025-07-04",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030611.pdf",
+      "sha256": "3e720847905f6bce558353123a07904111e017340350a8571b5aa471f5af44a0",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030611",
+        "member_name": "Hon. John W. Rose",
+        "state_district": "TN06",
+        "signed_date": "2025-07-04",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030611.pdf",
+        "source_sha256": "3e720847905f6bce558353123a07904111e017340350a8571b5aa471f5af44a0",
+        "raw_filename": "house-2025-20030611.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "FIMM MONEY MARKET PORT FUND INSTL CL M/M",
+            "asset_type_code": "OT",
+            "ticker": "FNSXX",
+            "action": "Sale",
+            "trade_date": "2025-06-23",
+            "notification_date": "2025-06-24",
+            "amount_min_usd": 15001,
+            "amount_max_usd": 50000,
+            "description": "FIMM MONEY MARKET PORT FUND INSTL CL M/M (FNSXX)",
+            "comments": "Subholding: Raymond James Brokerage Account"
+          },
+          {
+            "row_number": 2,
+            "owner_code": null,
+            "asset_name": "JPMORGAN U.S. GOVERNMENT MONEY MARKET FD CAPITAL CL M/M (Symbol: OGVXX) TDL: 006682076|4|N|4812C",
+            "asset_type_code": "OT",
+            "ticker": null,
+            "action": "Sale",
+            "trade_date": "2025-06-23",
+            "notification_date": "2025-06-24",
+            "amount_min_usd": 1000001,
+            "amount_max_usd": 5000000,
+            "description": "JPMORGAN U.S. GOVERNMENT MONEY MARKET FD CAPITAL CL M/M (Symbol: OGVXX)",
+            "comments": "Subholding: Raymond James Brokerage Account"
+          }
+        ],
+        "transaction_count": 2
+      }
+    },
+    {
+      "filing_id": "20030610",
+      "name": "John W. Rose",
+      "district": "TN06",
+      "filed": "2025-07-04",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030610.pdf",
+      "sha256": "ac0d9746e5b38ed21324fcb984b80bd09944dcac361c4fdd0fbf7609f2d755fa",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    },
+    {
+      "filing_id": "20030587",
+      "name": "Virginia Foxx",
+      "district": "NC05",
+      "filed": "2025-07-03",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030587.pdf",
+      "sha256": "f07db2f6620ac5ee50ab3f33741a80b6f46485573b08bb17f12384d443af4076",
+      "status": "Needs review",
+      "reason": "Unparsed table text remains"
+    },
+    {
+      "filing_id": "20030494",
+      "name": "Scott Scott Franklin",
+      "district": "FL18",
+      "filed": "2025-07-03",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030494.pdf",
+      "sha256": "a3a95dd3e091f5a7efb46fe78eda1a531ebd9e35980bc23b45665d19fbb92bd0",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    },
+    {
+      "filing_id": "20030594",
+      "name": "Bradley S. Schneider",
+      "district": "IL10",
+      "filed": "2025-07-02",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030594.pdf",
+      "sha256": "fb44d41d91bbc12f28a1065bcbab2af5206e410719fe9a857f1b01a721e696d9",
+      "status": "Needs review",
+      "reason": "Unparsed table text remains"
+    },
+    {
+      "filing_id": "20030592",
+      "name": "April McClain Delaney",
+      "district": "MD06",
+      "filed": "2025-07-02",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030592.pdf",
+      "sha256": "58dbef06a193f232247b1584039d96acf977b3999ad681b1be9e244ae4c2e99a",
+      "status": "Needs review",
+      "reason": "Table layout requires review"
+    },
+    {
+      "filing_id": "20030591",
+      "name": "Bradley S. Schneider",
+      "district": "IL10",
+      "filed": "2025-07-01",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030591.pdf",
+      "sha256": "2ed80723a6d9db060d22a9b1dcd0cf376f47b3c3096bf8c01abbecbe56017cbb",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030591",
+        "member_name": "Hon. Bradley S. Schneider",
+        "state_district": "IL10",
+        "signed_date": "2025-07-01",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030591.pdf",
+        "source_sha256": "2ed80723a6d9db060d22a9b1dcd0cf376f47b3c3096bf8c01abbecbe56017cbb",
+        "raw_filename": "house-2025-20030591.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "Questek International, LLC",
+            "asset_type_code": "PS",
+            "ticker": null,
+            "action": "Sale",
+            "trade_date": "2024-06-09",
+            "notification_date": "2024-06-09",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": "Redeemed stock with the company",
+            "comments": "Subholding: 25 - Other Individual Investments"
+          }
+        ],
+        "transaction_count": 1
+      }
+    },
+    {
+      "filing_id": "20030585",
+      "name": "Max Miller",
+      "district": "OH07",
+      "filed": "2025-07-01",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030585.pdf",
+      "sha256": "858c526e8d6398a57715ff6f458f92929e51a27ea753fe7f44f053508e17508f",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030585",
+        "member_name": "Hon. Max Miller",
+        "state_district": "OH07",
+        "signed_date": "2025-07-01",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030585.pdf",
+        "source_sha256": "858c526e8d6398a57715ff6f458f92929e51a27ea753fe7f44f053508e17508f",
+        "raw_filename": "house-2025-20030585.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "AIX Ventures Fund II, LP (GLAS Funds, LP)",
+            "asset_type_code": "HN",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-06-16",
+            "notification_date": "2025-06-30",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": "Capital Call for AIX Ventures Fund II, LP (GLAS Funds LP) for $7,459.87",
+            "comments": "Subholding: 2012 Trust"
+          },
+          {
+            "row_number": 2,
+            "owner_code": null,
+            "asset_name": "Mercato Partners Traverse IV QP, LP (GLAS Funds, LP)",
+            "asset_type_code": "HN",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-06-30",
+            "notification_date": "2025-06-30",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": "Subholding: 2012 Trust"
+          },
+          {
+            "row_number": 3,
+            "owner_code": null,
+            "asset_name": "Trimer Capital Partners I LP (GLAS) - Core",
+            "asset_type_code": "HN",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-06-12",
+            "notification_date": "2025-06-30",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": "Capital call for $2,388.63 for Trimer Capital Partners I - Core",
+            "comments": "Subholding: 2012 Trust"
+          },
+          {
+            "row_number": 4,
+            "owner_code": null,
+            "asset_name": "Trimer Capital Partners I LP (GLAS) - Select",
+            "asset_type_code": "HN",
+            "ticker": null,
+            "action": "Purchase",
+            "trade_date": "2025-06-30",
+            "notification_date": "2025-06-30",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": "Capital call ($1,231.34) for Trimer Capital Partners I LP (GLAS) - Select",
+            "comments": "Subholding: 2012 Trust"
+          }
+        ],
+        "transaction_count": 4
+      }
+    },
+    {
+      "filing_id": "20030577",
+      "name": "Debbie Wasserman Schultz",
+      "district": "FL25",
+      "filed": "2025-07-01",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030577.pdf",
+      "sha256": "3c5b4dab82e5287fb7cb751ac75b8c59777e9651dce02d195a93fe389c96f3a4",
+      "status": "Imported",
+      "filing": {
+        "filing_id": "20030577",
+        "member_name": "Hon. Debbie Wasserman Schultz",
+        "state_district": "FL25",
+        "signed_date": "2025-07-01",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030577.pdf",
+        "source_sha256": "3c5b4dab82e5287fb7cb751ac75b8c59777e9651dce02d195a93fe389c96f3a4",
+        "raw_filename": "house-2025-20030577.pdf",
+        "transactions": [
+          {
+            "row_number": 1,
+            "owner_code": null,
+            "asset_name": "New Gold Inc.",
+            "asset_type_code": "ST",
+            "ticker": "NGD",
+            "action": "Purchase",
+            "trade_date": "2024-02-28",
+            "notification_date": "2025-06-27",
+            "amount_min_usd": 1001,
+            "amount_max_usd": 15000,
+            "description": null,
+            "comments": null
+          }
+        ],
+        "transaction_count": 1
+      }
+    },
+    {
+      "filing_id": "20030472",
+      "name": "Cleo Fields",
+      "district": "LA06",
+      "filed": "2025-07-01",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030472.pdf",
+      "sha256": "b7792e8b4cd473b26e4a1b749f28aa62f85ec8e5d46ea3742e0956e5b7da3804",
+      "status": "Needs review",
+      "reason": "Multi-page transaction table requires review"
+    }
+  ]
+}

@@ -1,0 +1,1856 @@
+{
+  "FL18": {
+    "name": "Scott Franklin",
+    "bioguide": "F000472",
+    "party": "Republican",
+    "district": "FL18",
+    "portrait": "/members/f000472.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/f000472_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/F000472",
+    "fec_source": "https://www.fec.gov/data/candidate/H0FL15104/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Appropriations",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Science, Space, and Technology",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Tom Cole",
+        "detail": "Chair, Committee on Appropriations · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Brian Babin",
+        "detail": "Chair, Committee on Science, Space, and Technology · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+        "detail": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202310209598737974",
+        "amount": 5000,
+        "date": "2023-09-25",
+        "committee": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL ASSOCIATION OF REALTORS",
+        "detail": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698652241",
+        "amount": 5000,
+        "date": "2024-09-20",
+        "committee": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+        "detail": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202406209649324866",
+        "amount": 5000,
+        "date": "2024-05-29",
+        "committee": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+      },
+      {
+        "label": "L3HARRIS TECHNOLOGIES, INC.",
+        "detail": "L3HARRIS TECHNOLOGIES, INC. PAC",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319607854069",
+        "amount": 5000,
+        "date": "2023-08-21",
+        "committee": "https://www.fec.gov/data/committee/C00100321/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "L3HARRIS TECHNOLOGIES, INC.",
+        "detail": "FRANKLIN VICTORY FUND",
+        "source": "https://lda.gov/filings/public/contribution/0ab0996e-6353-4405-8f29-0d48e05f0a09/print/",
+        "amount": 5600.0,
+        "date": "2025-03-26",
+        "contributor": "L3HARRIS TECHNOLOGIES, INC. PAC"
+      },
+      {
+        "label": "GENERAL ATOMICS",
+        "detail": "SCOTT FRANKLIN FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/e171ae67-1694-47fd-a509-d16bb0010172/print/",
+        "amount": 5000.0,
+        "date": "2025-03-21",
+        "contributor": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "APPLIED RESEARCH ASSOCIATES, INC.",
+        "detail": "SCOTT FRANKLIN FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/ee83fbb4-caef-4b7e-ab41-51ebdb96d0be/print/",
+        "amount": 5000.0,
+        "date": "2025-03-05",
+        "contributor": "APPLIED RESEARCH ASSOCIATES INC POLITICAL ACTION COMMITTEE ARAPAC"
+      },
+      {
+        "label": "AICPA ASSOCIATION OF INTERNATIONAL CERTIFIED PROFESSIONAL ACCOUNTANTS",
+        "detail": "SCOTT FRANKLIN FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/26153366-5301-450d-8050-a609ff3c9998/print/",
+        "amount": 3000.0,
+        "date": "2025-06-24",
+        "contributor": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "OH05": {
+    "name": "Robert E. Latta",
+    "bioguide": "L000566",
+    "party": "Republican",
+    "district": "OH05",
+    "portrait": "/members/l000566.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/l000566_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/L000566",
+    "fec_source": "https://www.fec.gov/data/candidate/H8OH05036/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Energy and Commerce",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Brett Guthrie",
+        "detail": "Chair, Committee on Energy and Commerce · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "INDIANA DENTAL PAC",
+        "detail": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202407199661438146",
+        "amount": 5000,
+        "date": "2024-06-28",
+        "committee": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+      },
+      {
+        "label": "UNITED STATES TELECOM ASSOCIATION",
+        "detail": "UNITED STATES TELECOM ASSOCIATION POLITICAL ACTION COMMITTEE (TELECOMPAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202310209598744618",
+        "amount": 5000,
+        "date": "2023-09-28",
+        "committee": "https://www.fec.gov/data/committee/C00000984/?cycle=2024"
+      },
+      {
+        "label": "FEDERATION OF AMERICAN HOSPITALS",
+        "detail": "FEDERATION OF AMERICAN HOSPITALS PAC",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698632717",
+        "amount": 5000,
+        "date": "2024-09-18",
+        "committee": "https://www.fec.gov/data/committee/C00002261/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+        "detail": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202305119581435140",
+        "amount": 5000,
+        "date": "2023-02-14",
+        "committee": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "DEERE & COMPANY",
+        "detail": "LATTA FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/e6ccf15c-6cd6-4f7f-9f22-220afcbb48d5/print/",
+        "amount": 5000.0,
+        "date": "2025-06-25",
+        "contributor": "DEERE AND COMPANY PAC (AKA JOHN DEERE PAC)"
+      },
+      {
+        "label": "AICPA ASSOCIATION OF INTERNATIONAL CERTIFIED PROFESSIONAL ACCOUNTANTS",
+        "detail": "LATTA PAC",
+        "source": "https://lda.gov/filings/public/contribution/26153366-5301-450d-8050-a609ff3c9998/print/",
+        "amount": 5000.0,
+        "date": "2025-06-24",
+        "contributor": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "TRANSCANADA PIPELINES, LTD",
+        "detail": "LATTA VICTORY FUND",
+        "source": "https://lda.gov/filings/public/contribution/ae3a0c35-b890-434c-bbd0-5cb38324e838/print/",
+        "amount": 5000.0,
+        "date": "2025-06-03",
+        "contributor": "TRANSCANADA PIPELINES, LTD"
+      },
+      {
+        "label": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+        "detail": "LEADERSHIP FOR AMERICA TODAY TOMORROW AND ALWAYS PAC",
+        "source": "https://lda.gov/filings/public/contribution/5be8ed06-9c4c-4340-8076-3413005dd5af/print/",
+        "amount": 5000.0,
+        "date": "2025-04-24",
+        "contributor": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "FL25": {
+    "name": "Debbie Wasserman Schultz",
+    "bioguide": "W000797",
+    "party": "Democrat",
+    "district": "FL25",
+    "portrait": "/members/w000797.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/w000797_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/W000797",
+    "fec_source": "https://www.fec.gov/data/candidate/H4FL20023/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Appropriations",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Foreign Affairs",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Tom Cole",
+        "detail": "Chair, Committee on Appropriations · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Brian J. Mast",
+        "detail": "Chair, Committee on Foreign Affairs · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+        "detail": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202410239710110574",
+        "amount": 5000,
+        "date": "2024-10-03",
+        "committee": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+      },
+      {
+        "label": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+        "detail": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202307209583858089",
+        "amount": 5000,
+        "date": "2023-06-20",
+        "committee": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+      },
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+        "detail": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202308089596502049",
+        "amount": 5000,
+        "date": "2023-06-08",
+        "committee": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+      },
+      {
+        "label": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+        "detail": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202310169598463841",
+        "amount": 5000,
+        "date": "2023-08-04",
+        "committee": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "UNITEDHEALTH GROUP, INC.",
+        "detail": "DEBBIE WASSERMAN SCHULTZ FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/5d4e29d1-7e30-4f66-ba7d-b7f972a29a5f/print/",
+        "amount": 5000.0,
+        "date": "2025-06-16",
+        "contributor": "UNITEDHEALTH GROUP, INC."
+      },
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+        "detail": "DEBBIE WASSERMAN SCHULTZ FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/9a7e9e54-9605-45d8-a780-5cb8a70dbf3c/print/",
+        "amount": 5000.0,
+        "date": "2025-05-08",
+        "contributor": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS"
+      },
+      {
+        "label": "UNITED FOOD & COMMERCIAL WORKERS INTERNATIONAL UNION",
+        "detail": "DEBBIE WASSERMAN SCHULTZ FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/f6b0f89e-a7d7-471b-915a-4cf58a56f00d/print/",
+        "amount": 5000.0,
+        "date": "2025-05-05",
+        "contributor": "UNITED FOOD & COMMERCIAL WORKERS ACTIVE BALLOT CLUB"
+      },
+      {
+        "label": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
+        "detail": "DEBBIE WASSERMAN SCHULTZ FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/fc9803a3-dff1-455a-be29-86f7c234932c/print/",
+        "amount": 5000.0,
+        "date": "2025-04-29",
+        "contributor": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "TX11": {
+    "name": "August Pfluger",
+    "bioguide": "P000048",
+    "party": "Republican",
+    "district": "TX11",
+    "portrait": "/members/p000048.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/p000048_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/P000048",
+    "fec_source": "https://www.fec.gov/data/candidate/H0TX11230/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Homeland Security",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Energy and Commerce",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [
+      {
+        "label": "Republican Study Committee",
+        "detail": "Chair in the 119th Congress",
+        "source": "https://rsc-pfluger.house.gov/about/chair"
+      },
+      {
+        "label": "MACH 1 Caucus",
+        "detail": "Co-founder, according to Pfluger's official biography",
+        "source": "https://rsc-pfluger.house.gov/about/chair"
+      }
+    ],
+    "officials": [
+      {
+        "label": "Andrew R. Garbarino",
+        "detail": "Chair, Committee on Homeland Security · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Brett Guthrie",
+        "detail": "Chair, Committee on Energy and Commerce · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "NATIONAL ASSOCIATION OF BROADCASTERS",
+        "detail": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202308149596551542",
+        "amount": 5000,
+        "date": "2023-07-18",
+        "committee": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL COTTON COUNCIL OF AMERICA",
+        "detail": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202310059597404994",
+        "amount": 5000,
+        "date": "2023-09-25",
+        "committee": "https://www.fec.gov/data/committee/C00023028/?cycle=2024"
+      },
+      {
+        "label": "AMERICAN OPTOMETRIC ASSOCIATION",
+        "detail": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202403199622509834",
+        "amount": 5000,
+        "date": "2024-02-27",
+        "committee": "https://www.fec.gov/data/committee/C00024968/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+        "detail": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202402289622290607",
+        "amount": 5000,
+        "date": "2023-05-08",
+        "committee": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "OVINTIV INC.",
+        "detail": "RAPTOR PAC",
+        "source": "https://lda.gov/filings/public/contribution/1a28393f-b5a3-44ed-868f-008791b11864/print/",
+        "amount": 5000.0,
+        "date": "2025-06-04",
+        "contributor": "OVINTIV USA INC. PAC"
+      },
+      {
+        "label": "SEMPRA",
+        "detail": "AUGUST PFLUGER FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/486d9e1e-21ad-4c5a-bf1e-8cf5c3a5bddc/print/",
+        "amount": 5000.0,
+        "date": "2025-04-16",
+        "contributor": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL"
+      },
+      {
+        "label": "BLUE CROSS AND BLUE SHIELD ASSOCIATION",
+        "detail": "RAPTOR PAC",
+        "source": "https://lda.gov/filings/public/contribution/ab63da73-91fb-41d3-be4e-2c3e82a750d0/print/",
+        "amount": 5000.0,
+        "date": "2025-03-16",
+        "contributor": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC"
+      },
+      {
+        "label": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
+        "detail": "AUGUST PFLUGER FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/844c9a7c-7f91-47ea-8673-0533486e177b/print/",
+        "amount": 5000.0,
+        "date": "2025-03-06",
+        "contributor": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER PAC"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "GA14": {
+    "name": "Marjorie Taylor Greene",
+    "bioguide": "G000596",
+    "party": "Republican",
+    "district": "GA14",
+    "portrait": "/members/g000596.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/g000596_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/G000596",
+    "fec_source": "https://www.fec.gov/data/candidate/H0GA06192/?cycle=2024",
+    "committees": [
+      {
+        "label": "House Committee on Homeland Security",
+        "detail": "Named to the 119th Congress majority roster in January 2025",
+        "source": "https://homeland.house.gov/2025/01/16/chairman-green-announces-homeland-security-committee-majority-membership-subcommittee-leaders-for-119th-congress/"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "James Comer",
+        "detail": "Announced Greene as chair of the Delivering on Government Efficiency subcommittee in January 2025",
+        "source": "https://oversight.house.gov/release/chairman-comer-announces-subcommittee-chairs-for-the-119th-congress/"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "MCCARTHY VICTORY FUND",
+        "detail": "MAJORITY COMMITTEE PAC--MC PAC",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202308189596629001",
+        "amount": 5000,
+        "date": "2023-07-06",
+        "committee": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+      },
+      {
+        "label": "NONE",
+        "detail": "HOUSE FREEDOM FUND",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202304209581192639",
+        "amount": 5000,
+        "date": "2023-03-22",
+        "committee": "https://www.fec.gov/data/committee/C00552851/?cycle=2024"
+      },
+      {
+        "label": "NONE",
+        "detail": "THE RIGHT GROUP",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202412059731509026",
+        "amount": 2500,
+        "date": "2024-08-14",
+        "committee": "https://www.fec.gov/data/committee/C00521823/?cycle=2024"
+      },
+      {
+        "label": "EMMER VICTORY COMMITTEE",
+        "detail": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202407199661380522",
+        "amount": 2500,
+        "date": "2024-06-07",
+        "committee": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA",
+        "detail": "GREENE FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/d98065a7-b623-46ae-bb59-f4e3199b6161/print/",
+        "amount": 2000.0,
+        "date": "2025-09-09",
+        "contributor": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. PAC"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "GA10": {
+    "name": "Mike Collins",
+    "bioguide": "C001129",
+    "party": "Republican",
+    "district": "GA10",
+    "portrait": "/members/c001129.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/c001129_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/C001129",
+    "fec_source": "https://www.fec.gov/data/candidate/H4GA10071/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Natural Resources",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Transportation and Infrastructure",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Science, Space, and Technology",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Bruce Westerman",
+        "detail": "Chair, Committee on Natural Resources · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Sam Graves",
+        "detail": "Chair, Committee on Transportation and Infrastructure · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Brian Babin",
+        "detail": "Chair, Committee on Science, Space, and Technology · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "UBS AMERICAS INC.",
+        "detail": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202406139648976433",
+        "amount": 5000,
+        "date": "2024-05-07",
+        "committee": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+      },
+      {
+        "label": "THE COCA-COLA COMPANY",
+        "detail": "THE COCA-COLA COMPANY NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202408209666644526",
+        "amount": 5000,
+        "date": "2024-07-17",
+        "committee": "https://www.fec.gov/data/committee/C00012468/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+        "detail": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202408209666503159",
+        "amount": 5000,
+        "date": "2024-07-23",
+        "committee": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL READY MIXED CONCRETE ASSOC",
+        "detail": "NATIONAL READY MIXED CONCRETE ASSN. PAC (CONCRETEPAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202406189649208814",
+        "amount": 5000,
+        "date": "2024-05-21",
+        "committee": "https://www.fec.gov/data/committee/C00114025/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "AICPA ASSOCIATION OF INTERNATIONAL CERTIFIED PROFESSIONAL ACCOUNTANTS",
+        "detail": "COLLINS FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/26153366-5301-450d-8050-a609ff3c9998/print/",
+        "amount": 2500.0,
+        "date": "2025-06-24",
+        "contributor": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "TRUCK RENTING AND LEASING ASSOCIATION",
+        "detail": "COLLINS FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/7f2ecd1a-61f1-41c2-9561-32ccd5fc91cc/print/",
+        "amount": 2500.0,
+        "date": "2025-06-04",
+        "contributor": "TRALAPAC"
+      },
+      {
+        "label": "AMERICAN FUEL & PETROCHEMICAL MANUFACTURERS",
+        "detail": "MIKE COLLINS FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/ce3f8b4f-bfbb-41f0-8e10-3bc4fec9b43b/print/",
+        "amount": 1000.0,
+        "date": "2025-06-23",
+        "contributor": "AMERICAN FUELS & PETROCHEMICAL MANUFACTURERS ASSOCIATION PAC"
+      },
+      {
+        "label": "AMERICAN MARITIME OFFICERS",
+        "detail": "COLLINS FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/3cbafecd-af71-43ac-9767-d3b92803decf/print/",
+        "amount": 1000.0,
+        "date": "2025-06-02",
+        "contributor": "AMERICAN MARITIME OFFICERS VOLUNTARY POLITICAL ACTION FUND"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "WA01": {
+    "name": "Suzan K. DelBene",
+    "bioguide": "D000617",
+    "party": "Democrat",
+    "district": "WA01",
+    "portrait": "/members/d000617.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/d000617_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/D000617",
+    "fec_source": "https://www.fec.gov/data/candidate/H0WA08046/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Ways and Means",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [
+      {
+        "label": "New Democrat Coalition",
+        "detail": "Listed member",
+        "source": "https://newdemocratcoalition.house.gov/members"
+      }
+    ],
+    "officials": [
+      {
+        "label": "Jason Smith",
+        "detail": "Chair, Committee on Ways and Means · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "AMERICAN MEDICAL ASSOCIATION",
+        "detail": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202410169698554407",
+        "amount": 5000,
+        "date": "2024-09-25",
+        "committee": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+      },
+      {
+        "label": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+        "detail": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202410249710185932",
+        "amount": 5000,
+        "date": "2024-10-15",
+        "committee": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+      },
+      {
+        "label": "FEDERATION OF AMERICAN HOSPITALS",
+        "detail": "FEDERATION OF AMERICAN HOSPITALS PAC",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202404199633529930",
+        "amount": 5000,
+        "date": "2024-01-10",
+        "committee": "https://www.fec.gov/data/committee/C00002261/?cycle=2024"
+      },
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+        "detail": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202308089596502041",
+        "amount": 5000,
+        "date": "2023-06-08",
+        "committee": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION, INC.",
+        "detail": "DCCC",
+        "source": "https://lda.gov/filings/public/contribution/d1facfce-d5df-4088-a134-0e3a3f01f651/print/",
+        "amount": 15000.0,
+        "date": "2025-05-31",
+        "contributor": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "AMERICAN FED OF GOVERNMENT EMPLOYEES, AFL-CIO",
+        "detail": "DCCC",
+        "source": "https://lda.gov/filings/public/contribution/8864e20d-ce0d-40bd-84fd-4409c6f8bd70/print/",
+        "amount": 15000.0,
+        "date": "2025-01-14",
+        "contributor": "AMERICAN FED OF GOVERNMENT EMPLOYEES, AFL-CIO"
+      },
+      {
+        "label": "AICPA ASSOCIATION OF INTERNATIONAL CERTIFIED PROFESSIONAL ACCOUNTANTS",
+        "detail": "DEMOCRATIC MAJORITY FUND",
+        "source": "https://lda.gov/filings/public/contribution/26153366-5301-450d-8050-a609ff3c9998/print/",
+        "amount": 5000.0,
+        "date": "2025-06-24",
+        "contributor": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "AMERICAN SENIORS HOUSING ASSOCIATION",
+        "detail": "DELBENE FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/df0d9d15-ce15-4969-addc-9297a38df994/print/",
+        "amount": 5000.0,
+        "date": "2025-05-02",
+        "contributor": "SENIORS HOUSING PAC"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "TN07": {
+    "name": "Mark E. Green",
+    "bioguide": "G000590",
+    "party": "Republican",
+    "district": "TN07",
+    "portrait": "/members/g000590.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/g000590_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/G000590",
+    "fec_source": "https://www.fec.gov/data/candidate/H8TN07076/?cycle=2024",
+    "committees": [
+      {
+        "label": "House Committee on Homeland Security",
+        "detail": "Chair at the start of the 119th Congress",
+        "source": "https://homeland.house.gov/2025/01/16/chairman-green-announces-homeland-security-committee-majority-membership-subcommittee-leaders-for-119th-congress/"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Bennie Thompson",
+        "detail": "Ranking member while Green chaired House Homeland Security in early 2025",
+        "source": "https://homeland.house.gov/2025/01/16/chairman-green-announces-homeland-security-committee-majority-membership-subcommittee-leaders-for-119th-congress/"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "AMERICAN MEDICAL ASSOCIATION",
+        "detail": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202408149666186347",
+        "amount": 5000,
+        "date": "2024-07-10",
+        "committee": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+        "detail": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202410249710209784",
+        "amount": 5000,
+        "date": "2024-10-08",
+        "committee": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+        "detail": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202408209666503839",
+        "amount": 5000,
+        "date": "2024-07-30",
+        "committee": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+      },
+      {
+        "label": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+        "detail": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202304209581205413",
+        "amount": 5000,
+        "date": "2023-03-28",
+        "committee": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "NATIONAL ASSOCIATION OF LETTER CARRIERS",
+        "detail": "TRUMP-GRAHAM MAJORITY FUND",
+        "source": "https://lda.gov/filings/public/contribution/3428e61f-6131-4d56-85e2-c0482aec43e0/print/",
+        "amount": 5000.0,
+        "date": "2025-10-29",
+        "contributor": "LETTER CARRIER POLITICAL FUND"
+      },
+      {
+        "label": "AMERICAN CRYSTAL SUGAR COMPANY",
+        "detail": "GREEN, MARK",
+        "source": "https://lda.gov/filings/public/contribution/84e47879-0d8e-4a51-8ca7-f4cee915bad4/print/",
+        "amount": 5000.0,
+        "date": "2025-04-16",
+        "contributor": "AMERICAN CRYSTAL SUGAR COMPANY PAC"
+      },
+      {
+        "label": "RAPISCAN SYSTEMS, INC.",
+        "detail": "MARK GREEN FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/8bd10542-0995-4d3f-a090-049221049b94/print/",
+        "amount": 5000.0,
+        "date": "2025-03-25",
+        "contributor": "OSI SYSTEMS INC PAC OSI PAC"
+      },
+      {
+        "label": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+        "detail": "NEVER SURRENDER PAC",
+        "source": "https://lda.gov/filings/public/contribution/9314319a-7b17-4e5b-a53d-3ada3d3779d8/print/",
+        "amount": 5000.0,
+        "date": "2025-03-20",
+        "contributor": "AMERICA'S ELECTRIC COOPERATIVES PAC"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "GA12": {
+    "name": "Rick W. Allen",
+    "bioguide": "A000372",
+    "party": "Republican",
+    "district": "GA12",
+    "portrait": "/members/a000372.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/a000372_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/A000372",
+    "fec_source": "https://www.fec.gov/data/candidate/H2GA12121/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Education and Workforce",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Energy and Commerce",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Tim Walberg",
+        "detail": "Chair, Committee on Education and Workforce · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Brett Guthrie",
+        "detail": "Chair, Committee on Energy and Commerce · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "NATIONAL ASSOCIATION OF BROADCASTERS",
+        "detail": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202409169675467642",
+        "amount": 5000,
+        "date": "2024-08-28",
+        "committee": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL COTTON COUNCIL OF AMERICA",
+        "detail": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202406189649214001",
+        "amount": 5000,
+        "date": "2024-03-26",
+        "committee": "https://www.fec.gov/data/committee/C00023028/?cycle=2024"
+      },
+      {
+        "label": "AFLAC",
+        "detail": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202404179633446733",
+        "amount": 5000,
+        "date": "2024-03-21",
+        "committee": "https://www.fec.gov/data/committee/C00034157/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL CHICKEN COUNCIL",
+        "detail": "NATIONAL CHICKEN COUNCIL POLITICAL ACTION COMMITTEE (FKA) NATIONAL BROILER COUNCIL PAC",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202404089627477283",
+        "amount": 5000,
+        "date": "2024-01-22",
+        "committee": "https://www.fec.gov/data/committee/C00034272/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "ASSOCIATED BUILDERS AND CONTRACTORS, INC.",
+        "detail": "RICK W. ALLEN FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/862789d6-9dba-43e1-97b2-49bd8de68919/print/",
+        "amount": 5000.0,
+        "date": "2025-06-24",
+        "contributor": "ASSOCIATED BUILDERS AND CONTRACTORS, INC."
+      },
+      {
+        "label": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
+        "detail": "RICK W ALLEN FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/fc9803a3-dff1-455a-be29-86f7c234932c/print/",
+        "amount": 5000.0,
+        "date": "2025-05-14",
+        "contributor": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "PFIZER INC.",
+        "detail": "RICK W. ALLEN FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/86004527-b817-478e-ae28-e242b5924a7e/print/",
+        "amount": 5000.0,
+        "date": "2025-03-24",
+        "contributor": "PFIZER INC. PAC"
+      },
+      {
+        "label": "COX ENTERPRISES INC.",
+        "detail": "RICK W. ALLEN FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/1c54fd69-4507-44ae-80b3-fc4f500b64e9/print/",
+        "amount": 5000.0,
+        "date": "2025-03-20",
+        "contributor": "COX ENTERPRISES PAC (COXPAC) INC."
+      }
+    ],
+    "lobby_checked": true
+  },
+  "TX32": {
+    "name": "Julie Johnson",
+    "bioguide": "J000310",
+    "party": "Democrat",
+    "district": "TX32",
+    "portrait": "/members/j000310.jpg",
+    "portrait_source": "https://member.house.gov/sites/evo-subsites/member.house.gov/files/tx32_johnson.png",
+    "profile_source": "https://bioguide.congress.gov/search/bio/J000310",
+    "fec_source": "https://www.fec.gov/data/candidate/H4TX32089/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Foreign Affairs",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on House Administration",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Homeland Security",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Joint Committee on the Library",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [
+      {
+        "label": "New Democrat Coalition",
+        "detail": "Listed member",
+        "source": "https://newdemocratcoalition.house.gov/members"
+      }
+    ],
+    "officials": [
+      {
+        "label": "Brian J. Mast",
+        "detail": "Chair, Committee on Foreign Affairs · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Bryan Steil",
+        "detail": "Chair, Committee on House Administration · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Andrew R. Garbarino",
+        "detail": "Chair, Committee on Homeland Security · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Bryan Steil",
+        "detail": "Chair, Joint Committee on the Library · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "INDIANA DENTAL PAC",
+        "detail": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202404239636708846",
+        "amount": 5000,
+        "date": "2023-09-05",
+        "committee": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+      },
+      {
+        "label": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+        "detail": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202410249710185936",
+        "amount": 5000,
+        "date": "2024-10-16",
+        "committee": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+      },
+      {
+        "label": "AMPAC",
+        "detail": "TEXAS MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202308019596491775",
+        "amount": 5000,
+        "date": "2023-06-26",
+        "committee": "https://www.fec.gov/data/committee/C00001214/?cycle=2024"
+      },
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+        "detail": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202409119675406538",
+        "amount": 5000,
+        "date": "2024-08-20",
+        "committee": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL & TRANSPORTATION WORKERS",
+        "detail": "JULIE JOHNSON FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/a49454ac-6b6e-4a51-8c77-e90d5cc12ef7/print/",
+        "amount": 5000.0,
+        "date": "2025-06-23",
+        "contributor": "INT'L ASSOC OF SHEET METAL AIR RAIL &TRANSPORTATION WORKERS"
+      },
+      {
+        "label": "HUMAN RIGHTS CAMPAIGN",
+        "detail": "JULIE JOHNSON FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/d96d0a54-d2f0-4e0f-ad11-2e21fb078a21/print/",
+        "amount": 2000.0,
+        "date": "2025-03-28",
+        "contributor": "HUMAN RIGHTS CAMPAIGN"
+      },
+      {
+        "label": "GENENTECH, INC",
+        "detail": "JULIE JOHNSON FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/7c92c8a7-7087-425c-b079-53dbdd95233d/print/",
+        "amount": 1000.0,
+        "date": "2025-06-24",
+        "contributor": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)"
+      },
+      {
+        "label": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
+        "detail": "JULIE JOHNSON FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/93c6eba6-4dcc-4219-810f-f244d6675cc2/print/",
+        "amount": 1000.0,
+        "date": "2025-05-20",
+        "contributor": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "IL01": {
+    "name": "Jonathan L. Jackson",
+    "bioguide": "J000309",
+    "party": "Democrat",
+    "district": "IL01",
+    "portrait": "/members/j000309.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/j000309_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/J000309",
+    "fec_source": "https://www.fec.gov/data/candidate/H2IL01349/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Agriculture",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Foreign Affairs",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Glenn Thompson",
+        "detail": "Chair, Committee on Agriculture · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Brian J. Mast",
+        "detail": "Chair, Committee on Foreign Affairs · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "ILLINOIS STATE BLACK CHAMBER OF COMMERCE, INC.",
+        "detail": "ILLINOIS BLACK BUSINESS POLITICAL ACTION FUND, INC.",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202304159580859102",
+        "amount": 15000,
+        "date": "2023-01-02",
+        "committee": "https://www.fec.gov/data/committee/C00830547/?cycle=2024"
+      },
+      {
+        "label": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+        "detail": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202309199597093667",
+        "amount": 5000,
+        "date": "2023-08-03",
+        "committee": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+      },
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+        "detail": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202406279652509787",
+        "amount": 5000,
+        "date": "2024-02-13",
+        "committee": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+      },
+      {
+        "label": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+        "detail": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202412119739859442",
+        "amount": 5000,
+        "date": "2024-11-01",
+        "committee": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "HEALTH CARE SERVICE CORPORATION, A MUTUAL LEGAL RESERVE COMPANY (HCSC)",
+        "detail": "JONATHAN JACKSON FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/1c828677-9b2a-4ae9-85e5-3ff4986bd183/print/",
+        "amount": 5000.0,
+        "date": "2025-04-01",
+        "contributor": "HEALTH CARE SERVICE CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+        "detail": "JONATHAN JACKSON FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/17e1273f-b9ce-4b25-a688-e47068ae6e99/print/",
+        "amount": 2500.0,
+        "date": "2025-05-20",
+        "contributor": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "AMERICAN ASSOCIATION FOR JUSTICE",
+        "detail": "JONATHAN JACKSON FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/7f1125d2-3cbc-460e-922f-64305fe10355/print/",
+        "amount": 2500.0,
+        "date": "2025-05-08",
+        "contributor": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "NATIONAL EDUCATION ASSOCIATION",
+        "detail": "JONATHAN JACKSON FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/d998969c-45de-4944-abd2-c349d9daaf67/print/",
+        "amount": 2000.0,
+        "date": "2025-05-13",
+        "contributor": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "OR02": {
+    "name": "Cliff Bentz",
+    "bioguide": "B000668",
+    "party": "Republican",
+    "district": "OR02",
+    "portrait": "/members/b000668.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/b000668_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/B000668",
+    "fec_source": "https://www.fec.gov/data/candidate/H0OR02127/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Energy and Commerce",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Natural Resources",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Brett Guthrie",
+        "detail": "Chair, Committee on Energy and Commerce · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Bruce Westerman",
+        "detail": "Chair, Committee on Natural Resources · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+        "detail": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202503059754039781",
+        "amount": 5000,
+        "date": "2024-07-17",
+        "committee": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL ASSOCIATION OF BROADCASTERS",
+        "detail": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202606299874278162",
+        "amount": 5000,
+        "date": "2024-03-20",
+        "committee": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+        "detail": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202402289622290535",
+        "amount": 5000,
+        "date": "2023-03-30",
+        "committee": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL ASSOCIATION OF REALTORS",
+        "detail": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202409199675532161",
+        "amount": 5000,
+        "date": "2024-08-23",
+        "committee": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+        "detail": "CLIFF BENTZ FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/17e1273f-b9ce-4b25-a688-e47068ae6e99/print/",
+        "amount": 5000.0,
+        "date": "2025-06-24",
+        "contributor": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+        "detail": "CLIFF BENTZ FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/5be8ed06-9c4c-4340-8076-3413005dd5af/print/",
+        "amount": 5000.0,
+        "date": "2025-06-17",
+        "contributor": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)"
+      },
+      {
+        "label": "CALPORTLAND COMPANY",
+        "detail": "CLIFF BENTZ FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/92d71e73-8681-48ed-a0b1-e16a43bb7fba/print/",
+        "amount": 5000.0,
+        "date": "2025-03-28",
+        "contributor": "CALPORTLAND COMPANY POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "WOOLPERT, INC.",
+        "detail": "CLIFF BENTZ FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/9e5ec46f-51b3-41d7-85ae-2f265cc558a6/print/",
+        "amount": 5000.0,
+        "date": "2025-02-03",
+        "contributor": "WOOLPERT INC PAC"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "CA11": {
+    "name": "Nancy Pelosi",
+    "bioguide": "P000197",
+    "party": "Democrat",
+    "district": "CA11",
+    "portrait": "/members/p000197.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/p000197_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/P000197",
+    "fec_source": "https://www.fec.gov/data/candidate/H8CA05035/?cycle=2024",
+    "committees": [],
+    "groups": [
+      {
+        "label": "Speaker Emerita",
+        "detail": "Served as Speaker of the House and formerly led House Democrats",
+        "source": "https://pelosi.house.gov/biography"
+      }
+    ],
+    "officials": [
+      {
+        "label": "Joe Biden",
+        "detail": "Awarded Pelosi the Presidential Medal of Freedom in 2024",
+        "source": "https://pelosi.house.gov/biography"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "INDIANA DENTAL PAC",
+        "detail": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202404239636708856",
+        "amount": 5000,
+        "date": "2023-09-29",
+        "committee": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+      },
+      {
+        "label": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+        "detail": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202310209598662656",
+        "amount": 5000,
+        "date": "2023-09-21",
+        "committee": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+      },
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+        "detail": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202406279652515222",
+        "amount": 5000,
+        "date": "2024-05-09",
+        "committee": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+      },
+      {
+        "label": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+        "detail": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202412119739859451",
+        "amount": 5000,
+        "date": "2024-10-31",
+        "committee": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "AMERICAN CRYSTAL SUGAR COMPANY",
+        "detail": "PELOSI, NANCY",
+        "source": "https://lda.gov/filings/public/contribution/c085c6a4-eae1-4556-95f8-ca3464bd850b/print/",
+        "amount": 5000.0,
+        "date": "2025-07-07",
+        "contributor": "AMERICAN CRYSTAL SUGAR COMPANY PAC"
+      },
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+        "detail": "NANCY PELOSI FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/9a7e9e54-9605-45d8-a780-5cb8a70dbf3c/print/",
+        "amount": 5000.0,
+        "date": "2025-06-18",
+        "contributor": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS"
+      },
+      {
+        "label": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES",
+        "detail": "PAC TO THE FUTURE",
+        "source": "https://lda.gov/filings/public/contribution/3701a786-6baf-456a-881f-5952637747ff/print/",
+        "amount": 5000.0,
+        "date": "2025-02-03",
+        "contributor": "AFSCME PEOPLE COMMITTEE"
+      },
+      {
+        "label": "AMERICAN FEDERATION OF TEACHERS",
+        "detail": "NANCY PELOSI FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/eac966a8-8b30-4676-aef2-a27df1afa516/print/",
+        "amount": 2500.0,
+        "date": "2025-09-24",
+        "contributor": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION (AFTCOPE)"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "GA01": {
+    "name": "Earl L. \"Buddy\" Carter",
+    "bioguide": "C001103",
+    "party": "Republican",
+    "district": "GA01",
+    "portrait": "/members/c001103.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/c001103_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/C001103",
+    "fec_source": "https://www.fec.gov/data/candidate/H4GA01039/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on the Budget",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Energy and Commerce",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Jodey C. Arrington",
+        "detail": "Chair, Committee on the Budget · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Brett Guthrie",
+        "detail": "Chair, Committee on Energy and Commerce · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "AMERICAN MEDICAL ASSOCIATION",
+        "detail": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202409119675406272",
+        "amount": 5000,
+        "date": "2024-08-29",
+        "committee": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+      },
+      {
+        "label": "INDIANA DENTAL PAC",
+        "detail": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202404239636708828",
+        "amount": 5000,
+        "date": "2023-09-29",
+        "committee": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+      },
+      {
+        "label": "AMERICAN ASSOCIATION OF ORAL AND MAXILLOFACIAL SURGEONS",
+        "detail": "AMERICAN ASSOCIATION OF ORAL AND MAXILLOFACIAL SURGEONS POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202412189739933962",
+        "amount": 5000,
+        "date": "2024-08-14",
+        "committee": "https://www.fec.gov/data/committee/C00005660/?cycle=2024"
+      },
+      {
+        "label": "CREDIT UNION NATIONAL ASSOCIATION, INC.",
+        "detail": "AMERICA'S CREDIT UNIONS PAC OF CREDIT UNION NATIONAL ASSOCIATION, INC.",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202501309748318129",
+        "amount": 5000,
+        "date": "2024-10-09",
+        "committee": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "ALLIANCE FOR PHYSICAL THERAPY QUALITY AND INNOVATION",
+        "detail": "TEAM BUDDY",
+        "source": "https://lda.gov/filings/public/contribution/dee30f15-7b36-4916-aec1-5e17ccd11807/print/",
+        "amount": 15000.0,
+        "date": "2025-04-03",
+        "contributor": "ALLIANCE FOR PHYSICAL THERAPY QUALITY AND INNOVATION"
+      },
+      {
+        "label": "COLLEGE OF AMERICAN PATHOLOGISTS",
+        "detail": "BUDDY PAC",
+        "source": "https://lda.gov/filings/public/contribution/e0ab1466-ce57-41de-a352-962762e1747c/print/",
+        "amount": 5000.0,
+        "date": "2025-03-27",
+        "contributor": "COLLEGE OF AMERICAN PATHOLOGISTS POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "HALL, RENDER, KILLIAN, HEATH & LYMAN, P.C.",
+        "detail": "TEAM BUDDY",
+        "source": "https://lda.gov/filings/public/contribution/47f7590c-eecc-4344-87f8-600aa9edeefd/print/",
+        "amount": 5000.0,
+        "date": "2025-02-26",
+        "contributor": "HALL RENDER KILLIAN HEATH LYMAN EMP. PAC"
+      },
+      {
+        "label": "NATIONAL CHICKEN COUNCIL",
+        "detail": "BUDDY CARTER FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/704bbc1f-8d46-49af-bb93-4d52e8f38e5f/print/",
+        "amount": 5000.0,
+        "date": "2025-02-03",
+        "contributor": "NATIONAL CHICKEN COUNCIL PAC"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "TX37": {
+    "name": "Lloyd Doggett",
+    "bioguide": "D000399",
+    "party": "Democrat",
+    "district": "TX37",
+    "portrait": "/members/d000399.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/d000399_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/D000399",
+    "fec_source": "https://www.fec.gov/data/candidate/H4TX10028/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on the Budget",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Joint Committee on Taxation",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Ways and Means",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Jodey C. Arrington",
+        "detail": "Chair, Committee on the Budget · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Jason Smith",
+        "detail": "Chair, Committee on Ways and Means · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "INDIANA DENTAL PAC",
+        "detail": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202501319753173303",
+        "amount": 5000,
+        "date": "2024-11-05",
+        "committee": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+      },
+      {
+        "label": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+        "detail": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202403199622508496",
+        "amount": 5000,
+        "date": "2024-02-21",
+        "committee": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+      },
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+        "detail": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202308099596504919",
+        "amount": 5000,
+        "date": "2023-07-05",
+        "committee": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+      },
+      {
+        "label": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+        "detail": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202403129622402575",
+        "amount": 5000,
+        "date": "2024-02-20",
+        "committee": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC.",
+        "detail": "DOGGETT FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/cedf8ff6-421a-470f-9dcb-b82396b36c62/print/",
+        "amount": 5000.0,
+        "date": "2025-06-11",
+        "contributor": "ACP SERVICES PAC"
+      },
+      {
+        "label": "AMERICAS CREDIT UNIONS, FKA CREDIT UNION NATIONAL ASSOCIATION, INC. DBA AMERICAS CREDIT UNIONS",
+        "detail": "DOGGETT FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/6acc01c1-ff04-4b65-bbbb-84b5ea0d57c4/print/",
+        "amount": 5000.0,
+        "date": "2025-05-27",
+        "contributor": "AMERICA'S CREDIT UNIONS PAC"
+      },
+      {
+        "label": "NAREIT",
+        "detail": "DOGGETT FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/0dc754ed-e516-4c9c-bc3e-25f5bc19a626/print/",
+        "amount": 5000.0,
+        "date": "2025-05-12",
+        "contributor": "REITPAC"
+      },
+      {
+        "label": "AMERICAN FEDERATION OF TEACHERS",
+        "detail": "DOGGETT FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/3e58d261-2659-44a9-82ea-c91d04c2b532/print/",
+        "amount": 5000.0,
+        "date": "2025-03-27",
+        "contributor": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION (AFTCOPE)"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "TN06": {
+    "name": "John W. Rose",
+    "bioguide": "R000612",
+    "party": "Republican",
+    "district": "TN06",
+    "portrait": "/members/r000612.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/r000612_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/R000612",
+    "fec_source": "https://www.fec.gov/data/candidate/H8TN06094/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Agriculture",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Financial Services",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Glenn Thompson",
+        "detail": "Chair, Committee on Agriculture · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "J. French Hill",
+        "detail": "Chair, Committee on Financial Services · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "MORTGAGE BANKERS ASSOCIATION",
+        "detail": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202407199661409723",
+        "amount": 5000,
+        "date": "2024-06-27",
+        "committee": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+      },
+      {
+        "label": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+        "detail": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202409209683359462",
+        "amount": 5000,
+        "date": "2024-08-14",
+        "committee": "https://www.fec.gov/data/committee/C00005249/?cycle=2024"
+      },
+      {
+        "label": "CREDIT UNION NATIONAL ASSOCIATION, INC.",
+        "detail": "AMERICA'S CREDIT UNIONS PAC OF CREDIT UNION NATIONAL ASSOCIATION, INC.",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202401299600545971",
+        "amount": 5000,
+        "date": "2023-12-06",
+        "committee": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+      },
+      {
+        "label": "UBS AMERICAS INC.",
+        "detail": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202408159666196469",
+        "amount": 5000,
+        "date": "2024-07-15",
+        "committee": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+        "detail": "JOHN ROSE FOR TENNESSEE",
+        "source": "https://lda.gov/filings/public/contribution/5be8ed06-9c4c-4340-8076-3413005dd5af/print/",
+        "amount": 3500.0,
+        "date": "2025-03-18",
+        "contributor": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)"
+      },
+      {
+        "label": "SAFARI CLUB INTERNATIONAL",
+        "detail": "JOHN ROSE FOR TENNESSEE",
+        "source": "https://lda.gov/filings/public/contribution/33ad8a95-a782-4c48-96d6-b2f64a4f1878/print/",
+        "amount": 2500.0,
+        "date": "2025-02-24",
+        "contributor": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)"
+      },
+      {
+        "label": "HARDWOOD FEDERATION",
+        "detail": "JOHN ROSE FOR TENNESSEE",
+        "source": "https://lda.gov/filings/public/contribution/9219a9f3-eeb6-4dea-89f6-0a7bc3c202ce/print/",
+        "amount": 1000.0,
+        "date": "2025-05-14",
+        "contributor": "HARDWOOD FEDERATION POLITICAL ACTION COMMITTEE (HFPAC)"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "IL10": {
+    "name": "Bradley Scott Schneider",
+    "bioguide": "S001190",
+    "party": "Democrat",
+    "district": "IL10",
+    "portrait": "/members/s001190.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/s001190_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/S001190",
+    "fec_source": "https://www.fec.gov/data/candidate/H2IL10068/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Foreign Affairs",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Ways and Means",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [
+      {
+        "label": "New Democrat Coalition",
+        "detail": "Chair on the coalition roster",
+        "source": "https://newdemocratcoalition.house.gov/members"
+      }
+    ],
+    "officials": [
+      {
+        "label": "Brian J. Mast",
+        "detail": "Chair, Committee on Foreign Affairs · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Jason Smith",
+        "detail": "Chair, Committee on Ways and Means · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+        "detail": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202404189633455708",
+        "amount": 5000,
+        "date": "2024-03-12",
+        "committee": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+      },
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+        "detail": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202406279652515217",
+        "amount": 5000,
+        "date": "2024-05-02",
+        "committee": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+      },
+      {
+        "label": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+        "detail": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202412119739859456",
+        "amount": 5000,
+        "date": "2024-11-01",
+        "committee": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+      },
+      {
+        "label": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+        "detail": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202408209674771327",
+        "amount": 5000,
+        "date": "2024-07-16",
+        "committee": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL & TRANSPORTATION WORKERS",
+        "detail": "BRAD SCHNEIDER FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/a49454ac-6b6e-4a51-8c77-e90d5cc12ef7/print/",
+        "amount": 5000.0,
+        "date": "2025-06-23",
+        "contributor": "INT'L ASSOC OF SHEET METAL AIR RAIL &TRANSPORTATION WORKERS"
+      },
+      {
+        "label": "AVANGRID, INC.",
+        "detail": "SCHNEIDER FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/2ed46a2f-5e46-4dee-9453-ced286eddd05/print/",
+        "amount": 5000.0,
+        "date": "2025-06-06",
+        "contributor": "AVANGRID PAC"
+      },
+      {
+        "label": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION, INC.",
+        "detail": "SCHNEIDER FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/d1facfce-d5df-4088-a134-0e3a3f01f651/print/",
+        "amount": 5000.0,
+        "date": "2025-05-31",
+        "contributor": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE"
+      },
+      {
+        "label": "AICPA ASSOCIATION OF INTERNATIONAL CERTIFIED PROFESSIONAL ACCOUNTANTS",
+        "detail": "SCHNEIDER FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/26153366-5301-450d-8050-a609ff3c9998/print/",
+        "amount": 5000.0,
+        "date": "2025-04-15",
+        "contributor": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE"
+      }
+    ],
+    "lobby_checked": true
+  },
+  "OH07": {
+    "name": "Max L. Miller",
+    "bioguide": "M001222",
+    "party": "Republican",
+    "district": "OH07",
+    "portrait": "/members/m001222.jpg",
+    "portrait_source": "https://www.congress.gov/img/member/m001222_200.jpg",
+    "profile_source": "https://bioguide.congress.gov/search/bio/M001222",
+    "fec_source": "https://www.fec.gov/data/candidate/H2OH16051/?cycle=2024",
+    "committees": [
+      {
+        "label": "Committee on Foreign Affairs",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Committee on Ways and Means",
+        "detail": "Member · November 3, 2026",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "groups": [],
+    "officials": [
+      {
+        "label": "Brian J. Mast",
+        "detail": "Chair, Committee on Foreign Affairs · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      {
+        "label": "Jason Smith",
+        "detail": "Chair, Committee on Ways and Means · November 3, 2026 roster",
+        "source": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      }
+    ],
+    "campaign_groups": [
+      {
+        "label": "NONE",
+        "detail": "MAX MILLER VICTORY",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202307149582564157",
+        "amount": 88988,
+        "date": "2023-06-30",
+        "committee": "https://www.fec.gov/data/committee/C00779827/?cycle=2024"
+      },
+      {
+        "label": "NONE",
+        "detail": "NORPAC",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202403059622313852",
+        "amount": 14900,
+        "date": "2024-02-28",
+        "committee": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+      },
+      {
+        "label": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+        "detail": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202403199622508504",
+        "amount": 5000,
+        "date": "2024-02-14",
+        "committee": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+      },
+      {
+        "label": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+        "detail": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+        "source": "https://docquery.fec.gov/cgi-bin/fecimg/?202310169598469800",
+        "amount": 5000,
+        "date": "2023-09-29",
+        "committee": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+      }
+    ],
+    "lobby_reports": [
+      {
+        "label": "THE OPTIONS CLEARING CORPORATION",
+        "detail": "MAX MILLER FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/72398081-da65-4814-90f8-9b58b46821e2/print/",
+        "amount": 3500.0,
+        "date": "2025-06-23",
+        "contributor": "THE OPTIONS CLEARING CORPORATION"
+      },
+      {
+        "label": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+        "detail": "MAX MILLER FOR CONGRESS",
+        "source": "https://lda.gov/filings/public/contribution/3e68554c-ae3b-4ebb-9ca4-4d07b1868881/print/",
+        "amount": 2500.0,
+        "date": "2025-02-21",
+        "contributor": "NAIFAPAC"
+      },
+      {
+        "label": "HALL, RENDER, KILLIAN, HEATH & LYMAN, P.C.",
+        "detail": "MAX MILLER VICTORY",
+        "source": "https://lda.gov/filings/public/contribution/47f7590c-eecc-4344-87f8-600aa9edeefd/print/",
+        "amount": 2500.0,
+        "date": "2025-02-12",
+        "contributor": "HALL RENDER KILLIAN HEATH LYMAN EMP. PAC"
+      },
+      {
+        "label": "THE AFFORDABLE HOUSING TAX CREDIT COALITION",
+        "detail": "MAX MILLER VICTORY",
+        "source": "https://lda.gov/filings/public/contribution/382737d6-bdec-4a3e-aedd-ae7db8e11093/print/",
+        "amount": 2500.0,
+        "date": "2025-02-11",
+        "contributor": "AFFORDABLE HOUSING TAX CREDIT COALITION PAC"
+      }
+    ],
+    "lobby_checked": true
+  }
+}

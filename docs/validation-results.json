@@ -1,0 +1,830 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-01T05:42:38.743694+00:00",
+  "dataset_revision": "687f8d7367a2866219285fa6206ea891b93dcef6",
+  "snapshot_sha256": "71cda73ba0f8d7b89fe0c4003ea671792eaa75af37b8dee86f47ab62827d3f61",
+  "source_audit": {
+    "selection": "Fixed SHA-256 seed, up to four PDFs per year/edge-case stratum; whole-PDF hash split. No held-out-driven tuning.",
+    "comparison_fields": [
+      "asset_description_without_terminal_printed_ticker",
+      "asset_code",
+      "printed_ticker",
+      "action",
+      "trade_date",
+      "notification_date",
+      "owner_code_raw",
+      "amount_low",
+      "amount_high"
+    ],
+    "matching": "Multiset equality within the same fingerprint-verified PDF; never infer printed row ID from zero-based source index.",
+    "limits": "Agreement with an independent strict text parser is not ground truth. Unsupported layouts, missing originals, ambiguous formatting and source errors remain unresolved; no automatic acceptance of upstream model extraction.",
+    "splits": {
+      "development": {
+        "files": 13,
+        "statuses": {
+          "exact_field_agreement": 9,
+          "field_disagreement": 1,
+          "unsupported_independent_parser": 3
+        },
+        "exact_nine_field_rows": 48,
+        "compared_rows": 50,
+        "agreement_fraction": 0.96
+      },
+      "held_out": {
+        "files": 16,
+        "statuses": {
+          "exact_field_agreement": 9,
+          "unsupported_independent_parser": 6,
+          "field_disagreement": 1
+        },
+        "exact_nine_field_rows": 19,
+        "compared_rows": 20,
+        "agreement_fraction": 0.95
+      }
+    },
+    "files": [
+      {
+        "filing_id": "20019707",
+        "split": "development",
+        "strata": [
+          "2021",
+          "missing_owner"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019707.pdf",
+        "source_sha256": "3cf25e05094b6fffe1dd096abb483ecc9e5fb3ac3908104af515f4ce40e96188",
+        "upstream_rows": 17,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 17,
+        "exact_rows": 17,
+        "compared_rows": 17,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20020740",
+        "split": "development",
+        "strata": [
+          "amendment"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020740.pdf",
+        "source_sha256": "05e9187f51b5328f4dbe17b326aadbedb23e97f3d7b9d5ec25207d030af02bfa",
+        "upstream_rows": 1,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 1,
+        "exact_rows": 1,
+        "compared_rows": 1,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20022685",
+        "split": "development",
+        "strata": [
+          "2023"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022685.pdf",
+        "source_sha256": "3140f44f7dcbf3dd3834efb51f201e9a3bc4e9b55e488a94b908325421a6c886",
+        "upstream_rows": 5,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 5,
+        "exact_rows": 5,
+        "compared_rows": 5,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20023612",
+        "split": "development",
+        "strata": [
+          "2023",
+          "missing_owner"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023612.pdf",
+        "source_sha256": "ec03aab3da3d0502b8adb76cf8ecc0af256f8dbcab8d0405a862d0241d27690f",
+        "upstream_rows": 4,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 4,
+        "exact_rows": 4,
+        "compared_rows": 4,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20023767",
+        "split": "development",
+        "strata": [
+          "amendment"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20023767.pdf",
+        "source_sha256": "09cbea1616217c978136ce97d90952361953de2346573143c1af0486886af07f",
+        "upstream_rows": 3,
+        "fingerprint_verified": true,
+        "status": "field_disagreement",
+        "parser_rows": 3,
+        "exact_rows": 1,
+        "compared_rows": 3,
+        "unmatched_upstream": [
+          {
+            "fields": [
+              "simon ppty group lp note call make whole 2.45000% 09/13/2029",
+              "CS",
+              null,
+              "sale",
+              "2023-09-13",
+              "2023-09-25",
+              null,
+              15001.0,
+              50000.0
+            ],
+            "count": 1
+          },
+          {
+            "fields": [
+              "boeing co note call make whole 3.62500% 02/01/2031",
+              "CS",
+              null,
+              "purchase",
+              "2023-09-15",
+              "2023-09-25",
+              null,
+              15001.0,
+              50000.0
+            ],
+            "count": 1
+          }
+        ],
+        "unmatched_parser": [
+          {
+            "fields": [
+              "2000111428 boeing co note call make whole 3.62500% 02/01/2031",
+              "CS",
+              null,
+              "purchase",
+              "2023-09-15",
+              "2023-09-25",
+              null,
+              15001,
+              50000
+            ],
+            "count": 1
+          },
+          {
+            "fields": [
+              "2000111429 simon ppty group lp note call make whole 2.45000% 09/13/2029",
+              "CS",
+              null,
+              "sale",
+              "2023-09-13",
+              "2023-09-25",
+              null,
+              15001,
+              50000
+            ],
+            "count": 1
+          }
+        ]
+      },
+      {
+        "filing_id": "20023987",
+        "split": "development",
+        "strata": [
+          "missing_amount"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023987.pdf",
+        "source_sha256": "2e245b53e3a9c8f1f0e64b39ae3ce2a5e33abb5bec8d50ede1e8dc5c282172cb",
+        "upstream_rows": 9,
+        "fingerprint_verified": true,
+        "status": "unsupported_independent_parser",
+        "detail": "Missing or ambiguous filing ID in PDF text"
+      },
+      {
+        "filing_id": "20024797",
+        "split": "development",
+        "strata": [
+          "2024"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024797.pdf",
+        "source_sha256": "8e730d54db9f2c6f652ac04af83c8f0a86f31636a3733422a93752b4c441b39d",
+        "upstream_rows": 2,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 2,
+        "exact_rows": 2,
+        "compared_rows": 2,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20026099",
+        "split": "development",
+        "strata": [
+          "2024"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026099.pdf",
+        "source_sha256": "f38eea3269b45e7752b56fb7d6221da675773fd80fee1f2a205939483d2674cf",
+        "upstream_rows": 8,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 8,
+        "exact_rows": 8,
+        "compared_rows": 8,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20026736",
+        "split": "development",
+        "strata": [
+          "2025",
+          "missing_ticker"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026736.pdf",
+        "source_sha256": "da2fb327eba8d9665a85ec321f9c4b135a52badf14cb22640be0d7c5bbe17a94",
+        "upstream_rows": 1,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 1,
+        "exact_rows": 1,
+        "compared_rows": 1,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20030579",
+        "split": "development",
+        "strata": [
+          "2025",
+          "missing_ticker"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030579.pdf",
+        "source_sha256": "ec9da74da27feebe1f973c3c1471cee6ea1a822b71dfcdc79e74f8e4bb1b6a63",
+        "upstream_rows": 1,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 1,
+        "exact_rows": 1,
+        "compared_rows": 1,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20032269",
+        "split": "development",
+        "strata": [
+          "2025"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032269.pdf",
+        "source_sha256": "dd0ad1adc5471e5e0e547e9eca748fccceed46d85065160ca3340e181b07b02c",
+        "upstream_rows": 8,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 8,
+        "exact_rows": 8,
+        "compared_rows": 8,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "8219062",
+        "split": "development",
+        "strata": [
+          "amendment"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/8219062.pdf",
+        "source_sha256": "9ce3a28711a15e6c7376d24139f4022930844700e7d43d1d5447f452dbbe7196",
+        "upstream_rows": 15,
+        "fingerprint_verified": true,
+        "status": "unsupported_independent_parser",
+        "detail": "Missing or ambiguous filing ID in PDF text"
+      },
+      {
+        "filing_id": "8220451",
+        "split": "development",
+        "strata": [
+          "2024"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/8220451.pdf",
+        "source_sha256": "5f67e4ab15015d19234ab09eee7f636c833a86426f6cf8dff91a6679cd265cfa",
+        "upstream_rows": 424,
+        "fingerprint_verified": true,
+        "status": "unsupported_independent_parser",
+        "detail": "Missing or ambiguous filing ID in PDF text"
+      },
+      {
+        "filing_id": "20019288",
+        "split": "held_out",
+        "strata": [
+          "2021",
+          "missing_owner"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019288.pdf",
+        "source_sha256": "7b3cfac05ed39b55dcf78e705d1de8431d40c82f71616d5b9e4b3d83367829c2",
+        "upstream_rows": 2,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 2,
+        "exact_rows": 2,
+        "compared_rows": 2,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20019489",
+        "split": "held_out",
+        "strata": [
+          "2021",
+          "missing_owner",
+          "missing_ticker"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019489.pdf",
+        "source_sha256": "25d7b777c10878570892729d6b52cc6d0f1ff749a92a27bd67398b1282bb2320",
+        "upstream_rows": 1,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 1,
+        "exact_rows": 1,
+        "compared_rows": 1,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20019621",
+        "split": "held_out",
+        "strata": [
+          "missing_amount"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019621.pdf",
+        "source_sha256": "1e87d2d2afa4308d54f6dbb4c91e5764da736c675b267db7dec6fdabe8d0c096",
+        "upstream_rows": 3,
+        "fingerprint_verified": true,
+        "status": "unsupported_independent_parser",
+        "detail": "Unrecognized text in historical transaction table"
+      },
+      {
+        "filing_id": "20019787",
+        "split": "held_out",
+        "strata": [
+          "missing_amount"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019787.pdf",
+        "source_sha256": "102edd2672acb8e914bb48d0b4869e0ffbad0978e749b97859c81f5b09cd7931",
+        "upstream_rows": 6,
+        "fingerprint_verified": true,
+        "status": "unsupported_independent_parser",
+        "detail": "Unrecognized text in historical transaction table"
+      },
+      {
+        "filing_id": "20020448",
+        "split": "held_out",
+        "strata": [
+          "2022"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020448.pdf",
+        "source_sha256": "8f7c44affce207b7cc84cc2c74fb514eb37a33d118377f9c974e8710075f27fa",
+        "upstream_rows": 3,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 3,
+        "exact_rows": 3,
+        "compared_rows": 3,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20021220",
+        "split": "held_out",
+        "strata": [
+          "2025"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20021220.pdf",
+        "source_sha256": "8c00e45207dbb15be25130b228907cc6b0cbdbf85c6e0ff12e45ca999922b3ff",
+        "upstream_rows": 1,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 1,
+        "exact_rows": 1,
+        "compared_rows": 1,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20021477",
+        "split": "held_out",
+        "strata": [
+          "2022"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021477.pdf",
+        "source_sha256": "ba9a9780b34efdc47b4a9cc0ed40feee89ba26ee2646c89a03d529fc64264611",
+        "upstream_rows": 3,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 3,
+        "exact_rows": 3,
+        "compared_rows": 3,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20021681",
+        "split": "held_out",
+        "strata": [
+          "2022"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021681.pdf",
+        "source_sha256": "82f7a3d4872986faacacd2836997e25f785db4470330d51b55a8f5fa3491a1a5",
+        "upstream_rows": 1,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 1,
+        "exact_rows": 1,
+        "compared_rows": 1,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20021699",
+        "split": "held_out",
+        "strata": [
+          "2022"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021699.pdf",
+        "source_sha256": "e33858bdea7df7326b8adecfd2b8aa94b8934f775ba1bda484743b1962f64590",
+        "upstream_rows": 3,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 3,
+        "exact_rows": 3,
+        "compared_rows": 3,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20022895",
+        "split": "held_out",
+        "strata": [
+          "2023"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022895.pdf",
+        "source_sha256": "9dd06a541814efaf077a22768f90c5df763e820a17425f1be2c86295bd9cd028",
+        "upstream_rows": 1,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 1,
+        "exact_rows": 1,
+        "compared_rows": 1,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20022919",
+        "split": "held_out",
+        "strata": [
+          "2023"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022919.pdf",
+        "source_sha256": "d4b1a71f6ba52d6963856fd6a000d2f5c2c1ad2c378bd32e62904e958bf1fde8",
+        "upstream_rows": 1,
+        "fingerprint_verified": true,
+        "status": "field_disagreement",
+        "parser_rows": 1,
+        "exact_rows": 0,
+        "compared_rows": 1,
+        "unmatched_upstream": [
+          {
+            "fields": [
+              "banc of california, inc. depositary shares each representing a 1/40th interest in a share of 7.000% non-cumulative perpetual preferred stock, series e (banc$e)",
+              "ST",
+              null,
+              "sale",
+              "2022-03-15",
+              "2022-03-31",
+              null,
+              1001.0,
+              15000.0
+            ],
+            "count": 1
+          }
+        ],
+        "unmatched_parser": [
+          {
+            "fields": [
+              "banc of california, inc. depositary shares each representing a 1/40th interest in a share of 7.000% non- cumulative perpetual preferred stock, series e (banc$e)",
+              "ST",
+              null,
+              "sale",
+              "2022-03-15",
+              "2022-03-31",
+              null,
+              1001,
+              15000
+            ],
+            "count": 1
+          }
+        ]
+      },
+      {
+        "filing_id": "20023994",
+        "split": "held_out",
+        "strata": [
+          "amendment"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023994.pdf",
+        "source_sha256": "794b56dfde35de05b4435803d894b7447cd6382090254db94dfb6e0cf55fc3f2",
+        "upstream_rows": 1,
+        "fingerprint_verified": true,
+        "status": "unsupported_independent_parser",
+        "detail": "Missing or ambiguous filing ID in PDF text"
+      },
+      {
+        "filing_id": "20026002",
+        "split": "held_out",
+        "strata": [
+          "2024"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026002.pdf",
+        "source_sha256": "86c1e23eb1698515129f35d8a844a3fab246cce10dd662db5356939f633a7bc3",
+        "upstream_rows": 4,
+        "fingerprint_verified": true,
+        "status": "exact_field_agreement",
+        "parser_rows": 4,
+        "exact_rows": 4,
+        "compared_rows": 4,
+        "unmatched_upstream": [],
+        "unmatched_parser": []
+      },
+      {
+        "filing_id": "20028002",
+        "split": "held_out",
+        "strata": [
+          "missing_ticker"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20028002.pdf",
+        "source_sha256": "7ee193fbf805b4c38c7d4315649a1140fcaea9c3379fc55e192442b4642d52e1",
+        "upstream_rows": 13,
+        "fingerprint_verified": true,
+        "status": "unsupported_independent_parser",
+        "detail": "Missing or ambiguous filing ID in PDF text"
+      },
+      {
+        "filing_id": "8218413",
+        "split": "held_out",
+        "strata": [
+          "2021"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/8218413.pdf",
+        "source_sha256": "c369e2201d223d9d6556af9cfb03d1cf9cf56f89e7e669fa9f14d2fe51b96eb3",
+        "upstream_rows": 9,
+        "fingerprint_verified": true,
+        "status": "unsupported_independent_parser",
+        "detail": "Missing or ambiguous filing ID in PDF text"
+      },
+      {
+        "filing_id": "8220046",
+        "split": "held_out",
+        "strata": [
+          "missing_amount"
+        ],
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8220046.pdf",
+        "source_sha256": "18215d743456761cc0545db0b18d93f2a3d39c62d3491e18584e69f6aa5a439a",
+        "upstream_rows": 290,
+        "fingerprint_verified": true,
+        "status": "unsupported_independent_parser",
+        "detail": "Missing or ambiguous filing ID in PDF text"
+      }
+    ]
+  },
+  "score_sensitivity": {
+    "meaning": "Sensitivity to predeclared arbitrary research-priority settings, including a timing-only baseline. Ties use event ID. This assesses stability, not accuracy at detecting wrongdoing; no adjudicated-case labels exist and no weights were fitted.",
+    "as_of": "2025-12-31",
+    "results": [
+      {
+        "configuration": "production",
+        "parameters": {},
+        "scored": 61957,
+        "unscored": 271,
+        "nonzero": 9910,
+        "at_least_50": 4004,
+        "top_100_overlap_with_production": 1.0,
+        "changed_scores": 0,
+        "top_event_ids": [
+          "house:20020718:22",
+          "house:20019267:12",
+          "house:20020396:3",
+          "house:20020423:50",
+          "house:20020718:9",
+          "house:20022213:0",
+          "house:20022213:23",
+          "house:20022213:9",
+          "house:20024730:23",
+          "house:20024730:26"
+        ]
+      },
+      {
+        "configuration": "earlier_interval",
+        "parameters": {
+          "delay_threshold": 45
+        },
+        "scored": 61957,
+        "unscored": 271,
+        "nonzero": 11445,
+        "at_least_50": 4554,
+        "top_100_overlap_with_production": 0.8,
+        "changed_scores": 2896,
+        "top_event_ids": [
+          "house:20020718:22",
+          "house:20019267:12",
+          "house:20020396:3",
+          "house:20020423:50",
+          "house:20020718:9",
+          "house:20022213:0",
+          "house:20022213:23",
+          "house:20022213:9",
+          "house:20024730:23",
+          "house:20024730:26"
+        ]
+      },
+      {
+        "configuration": "later_interval",
+        "parameters": {
+          "delay_threshold": 90
+        },
+        "scored": 61957,
+        "unscored": 271,
+        "nonzero": 9039,
+        "at_least_50": 3634,
+        "top_100_overlap_with_production": 0.83,
+        "changed_scores": 1496,
+        "top_event_ids": [
+          "house:20020718:22",
+          "house:20019267:12",
+          "house:20020396:3",
+          "house:20020423:50",
+          "house:20020718:9",
+          "house:20022213:0",
+          "house:20022213:23",
+          "house:20022213:9",
+          "house:20024730:23",
+          "house:20024730:26"
+        ]
+      },
+      {
+        "configuration": "short_patterns",
+        "parameters": {
+          "reverse_window": 15,
+          "range_window": 60
+        },
+        "scored": 61957,
+        "unscored": 271,
+        "nonzero": 7910,
+        "at_least_50": 3998,
+        "top_100_overlap_with_production": 0.75,
+        "changed_scores": 2083,
+        "top_event_ids": [
+          "house:20019267:12",
+          "house:20020396:3",
+          "house:20025622:33",
+          "house:20025622:40",
+          "house:20030860:12",
+          "house:20030860:18",
+          "house:20030860:26",
+          "house:20030860:7",
+          "house:20030891:474",
+          "house:20032070:213"
+        ]
+      },
+      {
+        "configuration": "long_patterns",
+        "parameters": {
+          "reverse_window": 60,
+          "range_window": 180
+        },
+        "scored": 61957,
+        "unscored": 271,
+        "nonzero": 16266,
+        "at_least_50": 4045,
+        "top_100_overlap_with_production": 0.63,
+        "changed_scores": 6532,
+        "top_event_ids": [
+          "house:20019267:12",
+          "house:20020396:3",
+          "house:20020423:50",
+          "house:20020718:22",
+          "house:20020718:9",
+          "house:20022213:0",
+          "house:20022213:14",
+          "house:20022213:15",
+          "house:20022213:23",
+          "house:20022213:26"
+        ]
+      },
+      {
+        "configuration": "range_2x",
+        "parameters": {
+          "range_multiple": 2
+        },
+        "scored": 61957,
+        "unscored": 271,
+        "nonzero": 11136,
+        "at_least_50": 4004,
+        "top_100_overlap_with_production": 0.97,
+        "changed_scores": 1358,
+        "top_event_ids": [
+          "house:20020718:22",
+          "house:20022213:23",
+          "house:20019267:12",
+          "house:20020396:3",
+          "house:20020423:50",
+          "house:20020718:9",
+          "house:20022213:0",
+          "house:20022213:9",
+          "house:20024730:23",
+          "house:20024730:26"
+        ]
+      },
+      {
+        "configuration": "range_8x",
+        "parameters": {
+          "range_multiple": 8
+        },
+        "scored": 61957,
+        "unscored": 271,
+        "nonzero": 9538,
+        "at_least_50": 4004,
+        "top_100_overlap_with_production": 0.98,
+        "changed_scores": 408,
+        "top_event_ids": [
+          "house:20019267:12",
+          "house:20020396:3",
+          "house:20020423:50",
+          "house:20020718:22",
+          "house:20020718:9",
+          "house:20022213:0",
+          "house:20022213:23",
+          "house:20022213:9",
+          "house:20024730:23",
+          "house:20024730:26"
+        ]
+      },
+      {
+        "configuration": "equaler_weights",
+        "parameters": {
+          "weights": [
+            40,
+            30,
+            30
+          ]
+        },
+        "scored": 61957,
+        "unscored": 271,
+        "nonzero": 9910,
+        "at_least_50": 177,
+        "top_100_overlap_with_production": 0.5,
+        "changed_scores": 9253,
+        "top_event_ids": [
+          "house:20020718:22",
+          "house:20019267:12",
+          "house:20020307:0",
+          "house:20020396:3",
+          "house:20020423:50",
+          "house:20020718:23",
+          "house:20020718:9",
+          "house:20022213:0",
+          "house:20022213:23",
+          "house:20022213:9"
+        ]
+      },
+      {
+        "configuration": "interval_only",
+        "parameters": {
+          "weights": [
+            100,
+            0,
+            0
+          ]
+        },
+        "scored": 61957,
+        "unscored": 271,
+        "nonzero": 4933,
+        "at_least_50": 3975,
+        "top_100_overlap_with_production": 0.45,
+        "changed_scores": 8809,
+        "top_event_ids": [
+          "house:20000788:0",
+          "house:20000788:1",
+          "house:20000807:1",
+          "house:20000807:10",
+          "house:20000807:11",
+          "house:20000807:12",
+          "house:20000807:14",
+          "house:20000807:15",
+          "house:20000807:17",
+          "house:20000807:18"
+        ]
+      }
+    ]
+  }
+}

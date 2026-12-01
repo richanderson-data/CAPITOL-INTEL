@@ -1,0 +1,327 @@
+{
+  "cycle": 2024,
+  "committee_id": "C00797670",
+  "committee_name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+  "bulk_source": "https://www.fec.gov/campaign-finance-data/contributions-committees-candidates-file-description/",
+  "input_sha256": {
+    "fec-cn24.zip": "b4be1e6fae290282dac3933ba1e9f61b202873fb2ab96438400bcf62f4fd6a5f",
+    "fec-cm24.zip": "ccbff44a85cabd40fb2b478d0317f6c613ada6be940dbd4d26a4aa1e54ba376b",
+    "fec-pas224.zip": "0e8f093a7ccf4bbb4d6176f134c196a7fb828bf53b6ff2fb8deb83408fa9c91b"
+  },
+  "members": [
+    {
+      "district": "CA11",
+      "archive_name": "Hon. Nancy Pelosi",
+      "name": "Nancy Pelosi",
+      "candidate_id": "H8CA05035",
+      "committee_id": "C00213512",
+      "contributions": [
+        {
+          "date": "2024-01-25",
+          "amount_cents": 500000,
+          "image_id": "202402209619844899",
+          "transaction_id": "B5EEBE331C4084F00A3B"
+        }
+      ]
+    },
+    {
+      "district": "FL18",
+      "archive_name": "Hon. Scott Scott Franklin",
+      "name": "Scott Franklin",
+      "candidate_id": "H0FL15104",
+      "committee_id": "C00742247",
+      "contributions": [
+        {
+          "date": "2023-12-22",
+          "amount_cents": 500000,
+          "image_id": "202401319607870217",
+          "transaction_id": "BEF027B5BBBB249A08AA"
+        }
+      ]
+    },
+    {
+      "district": "FL25",
+      "archive_name": "Hon. Debbie Wasserman Schultz",
+      "name": "Debbie Wasserman Schultz",
+      "candidate_id": "H4FL20023",
+      "committee_id": "C00385773",
+      "contributions": [
+        {
+          "date": "2023-10-16",
+          "amount_cents": 500000,
+          "image_id": "202311209599245109",
+          "transaction_id": "BA95D62F15A164230AD8"
+        },
+        {
+          "date": "2023-07-06",
+          "amount_cents": 500000,
+          "image_id": "202308189596690824",
+          "transaction_id": "B49B00BE043AA49F09F2"
+        }
+      ]
+    },
+    {
+      "district": "GA01",
+      "archive_name": "Hon. Earl Leroy Carter",
+      "name": "Buddy Carter",
+      "candidate_id": "H4GA01039",
+      "committee_id": "C00543967",
+      "contributions": [
+        {
+          "date": "2024-05-07",
+          "amount_cents": 500000,
+          "image_id": "202406209652027289",
+          "transaction_id": "B1F1DAB3E308545559D8"
+        },
+        {
+          "date": "2023-04-13",
+          "amount_cents": 500000,
+          "image_id": "202310179598480929",
+          "transaction_id": "B0FF916C08F6A4CC1B7D"
+        }
+      ]
+    },
+    {
+      "district": "GA10",
+      "archive_name": "Hon. Michael A. Collins Jr",
+      "name": "Mike Collins",
+      "candidate_id": "H4GA10071",
+      "committee_id": "C00544684",
+      "contributions": []
+    },
+    {
+      "district": "GA12",
+      "archive_name": "Hon. Richard W. Allen",
+      "name": "Rick W. Allen",
+      "candidate_id": "H2GA12121",
+      "committee_id": "C00504019",
+      "contributions": [
+        {
+          "date": "2024-10-16",
+          "amount_cents": 500000,
+          "image_id": "202503039754018499",
+          "transaction_id": "BD916877FF00349A68C3"
+        },
+        {
+          "date": "2023-03-06",
+          "amount_cents": 500000,
+          "image_id": "202304209581209443",
+          "transaction_id": "B71C7F3380E9048A5A47"
+        }
+      ]
+    },
+    {
+      "district": "GA14",
+      "archive_name": "Hon. Marjorie Taylor Greene",
+      "name": "Marjorie Taylor Greene",
+      "candidate_id": "H0GA06192",
+      "committee_id": "C00708289",
+      "contributions": []
+    },
+    {
+      "district": "IL01",
+      "archive_name": "Hon. Jonathan Jackson",
+      "name": "Jonathan Jackson",
+      "candidate_id": "H2IL01349",
+      "committee_id": "C00802603",
+      "contributions": []
+    },
+    {
+      "district": "IL10",
+      "archive_name": "Hon. Bradley S. Schneider",
+      "name": "Brad Schneider",
+      "candidate_id": "H2IL10068",
+      "committee_id": "C00495952",
+      "contributions": [
+        {
+          "date": "2024-04-29",
+          "amount_cents": 500000,
+          "image_id": "202405209648576640",
+          "transaction_id": "B7740D5347A5C48D2876"
+        },
+        {
+          "date": "2023-10-05",
+          "amount_cents": 500000,
+          "image_id": "202311209599245567",
+          "transaction_id": "B377E3BD5755540898BA"
+        },
+        {
+          "date": "2023-06-01",
+          "amount_cents": 500000,
+          "image_id": "202311069598951117",
+          "transaction_id": "B4751718233E146BBA08"
+        }
+      ]
+    },
+    {
+      "district": "OH05",
+      "archive_name": "Hon. Robert E. Latta",
+      "name": "Robert E. Latta",
+      "candidate_id": "H8OH05036",
+      "committee_id": "C00438697",
+      "contributions": [
+        {
+          "date": "2024-07-29",
+          "amount_cents": 500000,
+          "image_id": "202408209666626458",
+          "transaction_id": "BB2815F98B8A14080B8D"
+        }
+      ]
+    },
+    {
+      "district": "OH07",
+      "archive_name": "Hon. Max Miller",
+      "name": "Max Miller",
+      "candidate_id": "H2OH16051",
+      "committee_id": "C00770818",
+      "contributions": [
+        {
+          "date": "2024-09-16",
+          "amount_cents": 500000,
+          "image_id": "202410189698670457",
+          "transaction_id": "B65EA9247D6FB4544A4A"
+        }
+      ]
+    },
+    {
+      "district": "OR02",
+      "archive_name": "Hon. Cliff Bentz",
+      "name": "Cliff Bentz",
+      "candidate_id": "H0OR02127",
+      "committee_id": "C00725465",
+      "contributions": [
+        {
+          "date": "2024-10-25",
+          "amount_cents": 500000,
+          "image_id": "202412059720969301",
+          "transaction_id": "B25D6EC766C6F40EA9B4"
+        },
+        {
+          "date": "2024-05-20",
+          "amount_cents": 500000,
+          "image_id": "202406209652027812",
+          "transaction_id": "B15246E83F27243FB96D"
+        }
+      ]
+    },
+    {
+      "district": "TN06",
+      "archive_name": "Hon. John W. Rose",
+      "name": "John W. Rose",
+      "candidate_id": "H8TN06094",
+      "committee_id": "C00652743",
+      "contributions": [
+        {
+          "date": "2024-08-21",
+          "amount_cents": 500000,
+          "image_id": "202409209675686773",
+          "transaction_id": "B4102E35B5DCC45379CC"
+        },
+        {
+          "date": "2024-08-09",
+          "amount_cents": 500000,
+          "image_id": "202409209675686774",
+          "transaction_id": "B03F61EAD38884E52A54"
+        },
+        {
+          "date": "2024-07-29",
+          "amount_cents": 500000,
+          "image_id": "202408209666627068",
+          "transaction_id": "B21908A6ED4E44B11ADE"
+        }
+      ]
+    },
+    {
+      "district": "TN07",
+      "archive_name": "Hon. Mark Dr Green",
+      "name": "Mark E. Green",
+      "candidate_id": "H8TN07076",
+      "committee_id": "C00658385",
+      "contributions": [
+        {
+          "date": "2024-09-03",
+          "amount_cents": 500000,
+          "image_id": "202410189698670078",
+          "transaction_id": "B7C0B3830F6E8460BBA1"
+        },
+        {
+          "date": "2023-07-14",
+          "amount_cents": 500000,
+          "image_id": "202308189596690858",
+          "transaction_id": "B987E664C67664A87ADC"
+        }
+      ]
+    },
+    {
+      "district": "TX11",
+      "archive_name": "Hon. August Lee Pfluger II",
+      "name": "August Pfluger",
+      "candidate_id": "H0TX11230",
+      "committee_id": "C00719294",
+      "contributions": [
+        {
+          "date": "2024-09-24",
+          "amount_cents": 500000,
+          "image_id": "202410189698671116",
+          "transaction_id": "BE9D6211465B448BA943"
+        },
+        {
+          "date": "2024-01-07",
+          "amount_cents": 500000,
+          "image_id": "202402209619844890",
+          "transaction_id": "BFFBD9C915D96496DA4C"
+        },
+        {
+          "date": "2023-08-29",
+          "amount_cents": 500000,
+          "image_id": "202309209597187853",
+          "transaction_id": "B0BEDB8CBD5CC4B1C881"
+        }
+      ]
+    },
+    {
+      "district": "TX32",
+      "archive_name": "Hon. Julie Johnson",
+      "name": "Julie Johnson",
+      "candidate_id": "H4TX32089",
+      "committee_id": "C00843003",
+      "contributions": [
+        {
+          "date": "2024-06-18",
+          "amount_cents": 500000,
+          "image_id": "202407199661389092",
+          "transaction_id": "BD644FDE3E9C24A6DBAF"
+        }
+      ]
+    },
+    {
+      "district": "TX37",
+      "archive_name": "Hon. Lloyd Doggett",
+      "name": "Lloyd Doggett",
+      "candidate_id": "H4TX10028",
+      "committee_id": "C00286500",
+      "contributions": []
+    },
+    {
+      "district": "WA01",
+      "archive_name": "Hon. Suzan K. DelBene",
+      "name": "Suzan DelBene",
+      "candidate_id": "H0WA08046",
+      "committee_id": "C00459099",
+      "contributions": [
+        {
+          "date": "2024-10-25",
+          "amount_cents": 500000,
+          "image_id": "202412059720969304",
+          "transaction_id": "B8FF70C600F3A4F50BCA"
+        },
+        {
+          "date": "2023-07-06",
+          "amount_cents": 500000,
+          "image_id": "202308189596690955",
+          "transaction_id": "B544968A56150464686A"
+        }
+      ]
+    }
+  ]
+}

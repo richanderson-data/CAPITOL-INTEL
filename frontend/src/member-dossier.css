@@ -1,0 +1,74 @@
+.nexus-member-roster { margin: 0 0 14px; }
+.nexus-member-roster-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.nexus-member-roster-heading h2 { margin: 0 0 8px; font: 700 14px Arial, sans-serif; }
+.nexus-member-roster-heading > span { color: var(--graph-muted); font: 11px var(--graph-mono); }
+.nexus-member-strip {
+  display: flex;
+  gap: 7px;
+  padding: 2px 2px 8px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #805563 #181316;
+}
+.nexus-member-strip button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  min-height: 49px;
+  padding: 4px 9px 4px 4px;
+  color: var(--graph-paper);
+  background: #1b1519;
+  border: 1px solid var(--graph-rule);
+  text-align: left;
+}
+.nexus-member-strip button:hover, .nexus-member-strip button[aria-pressed='true'] {
+  background: #39232d;
+  border-color: #e27587;
+}
+.nexus-member-strip strong { display: block; font-size: 12px; }
+.nexus-member-strip small { display: block; margin-top: 4px; color: var(--graph-muted); font: 10px var(--graph-mono); }
+.nexus [data-party='Democrat'] { color: #b8d9f9; }
+.nexus [data-party='Republican'] { color: #ffb6b5; }
+.nexus-member-strip img, .dossier-identity img, .nexus-floating-identity img {
+  display: block;
+  object-fit: cover;
+  object-position: center 24%;
+  background: #271f23;
+}
+.nexus-evidence.has-member {
+  max-height: calc(clamp(445px, 61svh, 820px) + 142px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #805563 #181316;
+}
+.nexus-evidence.has-member > ul { flex: none; overflow: visible; max-height: none; }
+.dossier-identity {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.dossier-identity h3 { margin: 0; }
+.dossier-identity p { margin: 5px 0; }
+.member-dossier a { color: var(--graph-accent); text-decoration: underline; text-underline-offset: 3px; font-size: 12px; }
+.member-dossier details { padding: 7px 0; border-bottom: 1px solid #74434f; }
+.member-dossier summary { cursor: pointer; color: var(--graph-paper); font-size: 12px; font-weight: 700; line-height: 1.4; }
+.member-dossier summary span { float: right; color: var(--graph-accent); font: 11px var(--graph-mono); margin: 2px 0 0 5px; }
+.member-dossier details p { overflow-wrap: anywhere; margin: 7px 0; }
+.dossier-references > div { padding: 8px 0; border-bottom: 1px solid #74434f; }
+.dossier-references > div:last-child { border: 0; }
+.dossier-references strong { font-size: 12px; overflow-wrap: anywhere; }
+.dossier-references p { margin: 3px 0 6px; }
+.nexus-floating-identity { display: flex; gap: 8px; align-items: center; }
+.nexus-floating-identity img { flex: none; width: 29px; height: 37px; }
+.nexus .nexus-floating-profile .nexus-floating-identity { flex-wrap: nowrap; }
+@media (max-width: 760px) {
+  .nexus-evidence.has-member { max-height: none; }
+}
+.dossier-evidence-label {
+  margin: 8px 0;
+  color: var(--graph-paper);
+  font: 700 12px Arial, sans-serif;
+}

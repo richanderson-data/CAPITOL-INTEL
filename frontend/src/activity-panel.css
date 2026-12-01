@@ -1,0 +1,37 @@
+.activity-launcher { display:inline-flex; align-items:center; gap:7px; flex-shrink:0; border:1px solid #8a897d; padding:8px 10px; border-radius:24px; color:inherit; text-decoration:none; font-size:11px; }
+.activity-launcher > span:last-child { opacity:.75; }
+.activity-light { width:7px; height:7px; border-radius:50%; background:#6b8275; }
+.activity-light[data-state=active] { background:#3449b7; }
+.activity-light[data-state=paused], .activity-light[data-state=issue] { background:#c26c36; }
+.activity-light[data-state=unknown] { background:#888; }
+.activity-dialog { position:fixed; inset:0 0 0 auto; margin:0; width:min(900px,96vw); max-width:96vw; height:100dvh; max-height:100dvh; box-sizing:border-box; padding:24px 28px 40px; border:0; border-left:2px solid #29261f; background:#f6f0e1; color:#211d16; overflow-y:auto; overscroll-behavior:contain; box-shadow:-12px 0 60px #0003; }
+.activity-dialog::backdrop { background:#10151b80; backdrop-filter:blur(3px); }
+.activity-close { display:block; margin-left:auto; padding:8px 12px; border:1px solid #8f8775; background:transparent; color:#211d16; cursor:pointer; font-weight:700; }
+.activity-dialog .agent-control { padding-top:12px; }
+.activity-dialog .agent-heading { margin-bottom:16px; }
+.activity-dialog .agent-heading h2 { font-size:42px; margin:0; letter-spacing:-.06em; }
+.activity-dialog .agent-heading p { font-size:14px; }
+.activity-tabs { display:flex; gap:8px; margin-bottom:18px; border-bottom:1px solid #bdb29b; padding-bottom:10px; }
+.activity-tabs button { padding:8px 12px; border:1px solid #a49b86; color:#211d16; background:transparent; cursor:pointer; font-weight:700; }
+.activity-tabs button[aria-pressed=true] { color:#fffaf0; background:#26251e; }
+.activity-dialog :is(a,button,input,summary):focus-visible { outline:3px solid #3449b7; outline-offset:3px; }
+.activity-text-link { border:0; padding:0; background:transparent; color:inherit; text-align:left; text-decoration:underline; cursor:pointer; font:700 13px/1.4 inherit; }
+.activity-automation { margin-top:20px; }
+.activity-explainer { font-size:13px; line-height:1.5; color:#655b49; }
+.activity-dialog .thread-settings-panel { margin:18px 0; padding:18px; border:1px solid #bdb29b; background:#fffaf0; color:#211d16; }
+.activity-dialog .thread-settings-panel h2 { margin-top:0; font-size:21px; }
+.activity-dialog .argus-maintenance { margin-top:20px; padding:18px; color:#211d16; background:#fffaf0; border:1px solid #bdb29b; }
+.activity-dialog .argus-maintenance :is(h3,p,a,label,summary) { color:inherit; }
+.activity-dialog .argus-check-report { margin-top:14px; }
+.activity-dialog .agent-sections { grid-template-columns:minmax(0,1fr); }
+@media(max-width:620px) {
+  .activity-launcher { margin-top:10px; }
+  .activity-dialog { width:100vw; max-width:100vw; padding:16px 18px 32px; border-left:0; }
+  .activity-tabs { flex-wrap:wrap; }
+}
+.activity-text-link { font:inherit; font-size:13px; font-weight:700; }
+.activity-dialog [data-view=automation] .agent-queue { padding:18px 22px; }
+.activity-dialog [data-view=automation] .agent-queue-state { font-size:25px; }
+.activity-dialog [data-view=automation] .agent-counts { display:none; }
+.activity-dialog .thread-settings-panel :is(label,small,legend) { color:#514a3d; }
+.activity-dialog .thread-settings-switch small { color:#655b49; }

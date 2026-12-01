@@ -1,0 +1,125 @@
+{
+  "kind": "historical_house_ptr_sample",
+  "filings": [
+    {
+      "filing_id": "20030630",
+      "member_name": "Hon. Nancy Pelosi",
+      "state_district": "CA11",
+      "signed_date": "2025-07-09",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030630.pdf",
+      "source_sha256": "d5e5acfb93b1e3fc8720212a4159927526039b57155f3e5a1a23ea297a4b79b6",
+      "raw_filename": "house-2025-20030630.pdf",
+      "transactions": [
+        {
+          "row_number": 1,
+          "owner_code": "SP",
+          "asset_name": "Broadcom Inc. - Common Stock",
+          "asset_type_code": "ST",
+          "ticker": "AVGO",
+          "action": "Purchase",
+          "trade_date": "2025-06-20",
+          "notification_date": "2025-06-20",
+          "amount_min_usd": 1000001,
+          "amount_max_usd": 5000000,
+          "description": "Exercised 200 call options purchased 6/24/24 (20,000 shares) at a strike price of $80 with an expiration date of 6/20/25.",
+          "comments": null
+        },
+        {
+          "row_number": 2,
+          "owner_code": "SP",
+          "asset_name": "Matthews International Mutual Fund",
+          "asset_type_code": "OT",
+          "ticker": null,
+          "action": "Sale",
+          "trade_date": "2025-06-20",
+          "notification_date": "2025-06-20",
+          "amount_min_usd": 15001,
+          "amount_max_usd": 50000,
+          "description": "Sale of 2,822 units.",
+          "comments": "Loss of $28,948 on sale."
+        }
+      ]
+    },
+    {
+      "filing_id": "20030711",
+      "member_name": "Hon. Marjorie Taylor Greene",
+      "state_district": "GA14",
+      "signed_date": "2025-07-22",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030711.pdf",
+      "source_sha256": "1410096be0e3c444643f0dd4f3d0a0d62142435ae5772f49e7754bcb5d929d71",
+      "raw_filename": "house-2025-20030711.pdf",
+      "transactions": [
+        {
+          "row_number": 1,
+          "owner_code": null,
+          "asset_name": "Palantir Technologies Inc. - Class A Common Stock",
+          "asset_type_code": "ST",
+          "ticker": "PLTR",
+          "action": "Purchase",
+          "trade_date": "2025-07-15",
+          "notification_date": "2025-07-16",
+          "amount_min_usd": 1001,
+          "amount_max_usd": 15000,
+          "description": null,
+          "comments": null
+        },
+        {
+          "row_number": 2,
+          "owner_code": null,
+          "asset_name": "Pepsico, Inc.",
+          "asset_type_code": "ST",
+          "ticker": "PEP",
+          "action": "Purchase",
+          "trade_date": "2025-07-15",
+          "notification_date": "2025-07-16",
+          "amount_min_usd": 1001,
+          "amount_max_usd": 15000,
+          "description": null,
+          "comments": null
+        },
+        {
+          "row_number": 3,
+          "owner_code": null,
+          "asset_name": "US Treasury Bill",
+          "asset_type_code": "GS",
+          "ticker": null,
+          "action": "Purchase",
+          "trade_date": "2025-07-15",
+          "notification_date": "2025-07-16",
+          "amount_min_usd": 100001,
+          "amount_max_usd": 250000,
+          "description": null,
+          "comments": null
+        },
+        {
+          "row_number": 4,
+          "owner_code": null,
+          "asset_name": "US Treasury Bill",
+          "asset_type_code": "GS",
+          "ticker": null,
+          "action": "Purchase",
+          "trade_date": "2025-07-15",
+          "notification_date": "2025-07-16",
+          "amount_min_usd": 100001,
+          "amount_max_usd": 250000,
+          "description": null,
+          "comments": null
+        },
+        {
+          "row_number": 5,
+          "owner_code": null,
+          "asset_name": "US Treasury Bill",
+          "asset_type_code": "GS",
+          "ticker": null,
+          "action": "Purchase",
+          "trade_date": "2025-07-14",
+          "notification_date": "2025-07-15",
+          "amount_min_usd": 100001,
+          "amount_max_usd": 250000,
+          "description": null,
+          "comments": null
+        }
+      ]
+    }
+  ]
+}

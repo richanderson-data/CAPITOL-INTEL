@@ -1,0 +1,55 @@
+.transactions-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .8fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 80px);
+  margin-inline: calc(-1 * clamp(20px, 4vw, 72px));
+  padding: 38px clamp(20px, 4vw, 72px) 46px;
+  border-bottom: 2px solid #171817;
+  background: #eae5d9;
+  overflow: hidden;
+}
+.transactions-hero::before {
+  content: '';
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  background: url('/editorial/transactions-comic.jpg') 82% 42% / cover no-repeat;
+  opacity: .38;
+  mix-blend-mode: multiply;
+}
+.transactions-hero::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, #eae5d9 4%, #eae5d9e8 31%, #eae5d959 68%, #eae5d926);
+}
+.transactions-hero-copy { position: relative; min-width: 0; }
+.transactions-hero-label { display:flex; align-items:center; gap:9px; margin:0; font-size:10px; font-weight:900; letter-spacing:.16em; text-transform:uppercase; }
+.transactions-hero-label::before { width:10px; height:10px; background:#f36542; transform:rotate(14deg); content:''; flex-shrink:0; }
+.transactions-hero h1 { margin:22px 0 0; font-size:clamp(48px, 6.5vw, 96px); font-weight:900; line-height:.91; letter-spacing:-.075em; }
+.transactions-hero h1 em { color:#263783; font:italic 1em Georgia,serif; letter-spacing:-.07em; }
+.transactions-trade-brief { padding:20px; border-left:3px solid #263783; background:#f5f0e3ed; max-width:440px; box-shadow:8px 8px 0 #1718170b; }
+.transactions-hero-intro { margin:12px 0 0; font-size:14px; line-height:1.5; }
+.transactions-hero-intro > strong { color:#263783; }
+.transactions-hero-link { display:inline-block; margin-top:12px; color:#263783; font-size:12px; font-weight:800; text-decoration:underline; text-underline-offset:3px; }
+.transactions-art-caption { position:absolute; bottom:10px; right:clamp(20px,4vw,72px); color:#48443e; font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:.12em; }
+#transactions-heading { scroll-margin-top:14px; }
+#transactions-heading:focus-visible { outline:2px solid #3449b7; outline-offset:4px; }
+.brief-filings { margin-top:.65rem; max-width:100%; font-size:12px; }
+.brief-filings summary { cursor:pointer; font-weight:700; text-decoration:underline; text-underline-offset:.2em; }
+.brief-filings ul { max-height:13rem; overflow:auto; margin:.6rem 0 0; padding:0; list-style:none; }
+.brief-filings button { width:100%; padding:.45rem .15rem; border:0; border-bottom:1px solid #b7b4a7; background:transparent; text-align:left; }
+.brief-filings button:hover { background:#ede8db; }
+@media(max-width:760px) {
+  .transactions-hero { grid-template-columns:minmax(0,1fr); gap:24px; padding-top:28px; }
+  .transactions-hero::before { background-position:65% center; opacity:.25; }
+  .transactions-hero::after { background:linear-gradient(90deg,#eae5d9e6,#eae5d966); }
+  .transactions-hero h1 { font-size:clamp(48px,10vw,74px); }
+  .transactions-trade-brief { max-width:none; }
+}
+/* Keep wide evidence tables inside their own horizontal scroller. */
+.transactions-shell { overflow-x: clip; }
