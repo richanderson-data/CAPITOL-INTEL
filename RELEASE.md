@@ -1,4 +1,4 @@
-# CAPITOL INTEL release 1.0.0
+# CAPITOL INTEL release 1.0.1
 
 This is a local academic research release with a prebuilt interface, pinned public snapshots, reproducible analytical examples and source code. The code is MIT licensed; data and third-party records have separate terms in DATA_NOTICE.md. Creator branding is omitted from the interface and package metadata. GitHub authorship records contributions.
 
@@ -48,8 +48,12 @@ python3 tools/manage.py serve --setup
 PYTHONPATH=backend .venv/bin/python -m pytest backend/tests tools/tests -q
 node --test tools/tests/*.test.mjs
 npm --prefix frontend run build
-python3 tools/manage.py bundle --output /tmp/CAPITOL-INTEL-v1.0.0.zip
-python3 tools/manage.py bundle --output /tmp/CAPITOL-INTEL-v1.0.0-demo.zip --include-demo-pdfs
+python3 tools/manage.py bundle --output /tmp/CAPITOL-INTEL-v1.0.1.zip
+python3 tools/manage.py bundle --output /tmp/CAPITOL-INTEL-v1.0.1-demo.zip --include-demo-pdfs
 ```
 
-Every package contains a file-level SHA-256 manifest. Fixed entry times/order produce the same bytes for unchanged inputs on the same Python/zlib toolchain. Old milestone and Suspicious Factor ZIPs are historical builds, superseded by v1.0.0. GitHub source downloads need a frontend build; use the attached release ZIP for its prebuilt interface.
+Every package contains a file-level SHA-256 manifest. Fixed entry times/order produce the same bytes for unchanged inputs on the same Python/zlib toolchain. Old milestone and Suspicious Factor ZIPs are historical builds, superseded by v1.0.1. GitHub source downloads need a frontend build; use the attached release ZIP for its prebuilt interface.
+
+## Packaging update 1.0.1
+
+This update keeps the standard MIT grant in LICENSE and the separate third-party data terms in DATA_NOTICE.md. Application code, public snapshots and compiled interface are unchanged from the verified 1.0.0 release.
