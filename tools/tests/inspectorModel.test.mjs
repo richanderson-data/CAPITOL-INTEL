@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { resolveProfile,safeSourceUrl,houseDocument,cachedDocument,researchSourceDocument } from '../../frontend/src/inspectorModel.ts'
+import { groupOrganizationRecords,resolveProfile,safeSourceUrl,houseDocument,cachedDocument,researchSourceDocument } from '../../frontend/src/inspectorModel.ts'
 const person={name:'Josh Gottheimer',district:'NJ05',bioguide:'G000583',fec_source:'https://www.fec.gov/data/candidates/house/?search=Josh'}
 test('reported full identity resolves without assigning district successors',()=>{
  assert.equal(resolveProfile({name:'Hon. Josh Gottheimer',district:'NJ05'},[person]),person)
@@ -35,4 +35,17 @@ test('research dates retain event/filing semantics instead of assuming publicati
  assert.equal(fec.dateBasis,'Source record date')
  const sec=researchSourceDocument({title:'10-Q',url:'https://example.org',kind:'Filed public record',published:'2025-04-30',date_basis:'SEC filing date'})
  assert.equal(sec.dateBasis,'SEC filing date')
+})
+
+
+test('organization groups retain dated evidence without merging different candidate identities',()=>{
+ const person={name:'Nancy Pelosi',district:'CA11',candidateId:'H8CA05035'}
+ const record={member:person,date:'2023-10-12',relation:'Direct campaign contribution',url:'https://example.org/2023',amount:3000}
+ const later={...record,date:'2024-05-24',url:'https://example.org/2024',amount:5000}
+ const other={...record,member:{...person,candidateId:'OTHER'}}
+ const groups=groupOrganizationRecords([record,later,other])
+ assert.equal(groups.length,2)
+ assert.deepEqual(groups[0].records,[record,later])
+ assert.equal(groups[1].records[0],other)
+ assert.equal(groupOrganizationRecords([{...record,member:{name:'Unresolved'}},{...later,member:{name:'Unresolved'}}]).length,2)
 })

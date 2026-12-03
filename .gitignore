@@ -13,3 +13,5 @@ data/*.sqlite3-wal
 releases/*.zip
 data/huggingface/
 data/market/
+
+/data/private-backups/

@@ -44,3 +44,19 @@ export function researchSourceDocument(source: {
     dateBasis:source.date_basis ?? (source.kind==='Filed public record' ? 'Source record date' : undefined),
     filingId:source.filing?.filing_id,row:source.filing?.row,sha256:source.filing?.sha256,contentStatus:source.content_status}
 }
+
+/** Group only verified identifiers, or an exact reported name plus district.
+ * Never merge people on surname or district alone. Keep every source entry.
+ */
+export function groupOrganizationRecords(records: OrganizationRecord[]) {
+  const groups = new Map<string, {key:string; member:MemberIdentity; records:OrganizationRecord[]}>()
+  records.forEach((record,index) => {
+    const member=record.member
+    const key=member.candidateId ? `fec:${member.candidateId}` : member.bioguide ? `bio:${member.bioguide}`
+      : member.district ? `reported:${member.name}:${member.district}` : `unresolved:${index}`
+    const group=groups.get(key)
+    if(group) group.records.push(record)
+    else groups.set(key,{key,member,records:[record]})
+  })
+  return [...groups.values()]
+}

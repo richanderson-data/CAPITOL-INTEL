@@ -164,3 +164,73 @@ def test_same_event_versions_are_corrections_rather_than_different_trades():
     assert history['contradictions']==[]
     assert history['corrections'] and history['corrections'][0]['superseded_sources']==[1]
     assert history['corrections'][0]['current_sources']==[2]
+
+
+def test_possible_repeats_preserve_distinct_products_owners_and_within_filing_rows():
+    from app.event_research import possible_repeat_groups
+    tables,p=fixture_catalog();base=make_catalog(tables,p,{})['events'][0]
+    base={**base,'amount_max_usd':15000}
+    repeat={**base,'event_id':'house:20000003:0','filing_id':'20000003'}
+    assert [len(g['records']) for g in possible_repeat_groups([base,repeat])]==[2]
+    for change in [{'asset_name':'Different product'}, {'owner':'spouse'}, {'amount_min_usd':15001},
+                   {'trade_date':'2025-01-03'}, {'partial_sale':True}, {'ticker':'DIFFERENT'}]:
+        assert len(possible_repeat_groups([base,{**repeat,**change}]))==2
+    assert len(possible_repeat_groups([base,{**repeat,'amount_max_usd':None}]))==2
+    assert len(possible_repeat_groups([{**base,'amount_max_usd':None},{**repeat,'amount_max_usd':None}]))==2
+    # Multiple matching rows in one filing could be separate trades. Keep all visible.
+    within={**base,'event_id':'house:20000001:1','source_row_index':1}
+    assert len(possible_repeat_groups([base,within,repeat]))==3
+
+
+def test_repeat_group_pagination_exports_and_point_in_time_handoff(monkeypatch,tmp_path):
+    import csv,io
+    tables,p=fixture_catalog();catalog=make_catalog(tables,p,{})
+    base={**catalog['events'][0],'amount_max_usd':15000,'superseded_at':None}
+    repeat={**base,'event_id':'house:20000003:0','filing_id':'20000003',
+            'source_url':'https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20000003.pdf',
+            'filing_date':'2025-01-07','available_at':'2025-01-07T20:00:00+00:00','first_available_at':'2025-01-07T20:00:00+00:00'}
+    others=[{**base,'event_id':f'house:other:{i}','asset_name':f'Other product {i}'} for i in range(51)]
+    catalog['events']=[base,*others,repeat]
+    path=tmp_path/'catalog.json.gz';path.write_bytes(gzip.compress(canonical(catalog)))
+    monkeypatch.setattr(main,'HF_SNAPSHOT',path)
+    with TestClient(main.app) as client:
+        early=client.get('/api/events?as_of=2025-01-05&group_repeats=true').json()
+        assert early['possible_repeat_groups']==0 and early['total']==early['display_total']==52
+        pages=[client.get(f'/api/events?as_of=2025-01-09&group_repeats=true&offset={offset}').json() for offset in [0,50]]
+        assert pages[0]['total']==53 and pages[0]['display_total']==52
+        assert pages[0]['has_more'] and not pages[1]['has_more']
+        entries=[e for page in pages for e in page['entries']]
+        assert len(entries)==52
+        grouped=next(e for e in entries if e['possible_repeat_records'])
+        assert {e['event_id'] for e in grouped['possible_repeat_records']}=={base['event_id'],repeat['event_id']}
+        for event in grouped['possible_repeat_records']:
+            history=client.get(f"/api/events/{event['event_id']}/versions?as_of=2025-01-09").json()
+            assert history['selected']['source_url']==event['source_url']
+        # Exact links and filters never pull another source into the selection.
+        exact=client.get('/api/events?as_of=2025-01-09&group_repeats=true&search=house:20000003:0').json()
+        assert exact['total']==1 and not exact['entries'][0]['possible_repeat_records']
+        assert client.get('/api/events?group_repeats=true&owner=spouse').json()['total']==0
+        rows=list(csv.DictReader(io.StringIO(client.get('/api/events/export?as_of=2025-01-09').text)))
+        assert len(rows)==53
+        flagged=[r for r in rows if r['possible_repeat_group']]
+        assert len(flagged)==2 and {r['possible_repeat_filings'] for r in flagged}=={'2'}
+        assert len({r['possible_repeat_group'] for r in flagged})==1
+        from app.event_research import research_sources
+        sources,_=research_sources(catalog,repeat['event_id'],'2025-01-09')
+        assert sources[0]['event_reference']['event_id']==repeat['event_id']
+        assert sources[0]['event_reference']['as_of']=='2025-01-09'
+        assert 'Possible repeated disclosure' in sources[0]['excerpt']
+        early_sources,_=research_sources(catalog,base['event_id'],'2025-01-05')
+        assert 'Possible repeated disclosure' not in early_sources[0]['excerpt']
+
+
+def test_repeat_group_uses_only_active_amendment_values():
+    from app.event_research import possible_repeat_groups
+    tables,p=fixture_catalog();catalog=make_catalog(tables,p,{})
+    old,new=catalog['events'];other={**old,'event_id':'house:20000003:0','filing_id':'20000003','superseded_at':None}
+    # Supply complete bounds so only the amendment's changed amount distinguishes it.
+    all_events=[{**e,'amount_max_usd':50000} for e in [old,new,other]]
+    early=event_versions_at(all_events,as_of_day('2025-01-05'))
+    late=event_versions_at(all_events,as_of_day('2025-01-09'))
+    assert len(possible_repeat_groups(early))==1
+    assert len(possible_repeat_groups(late))==2

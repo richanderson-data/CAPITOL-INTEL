@@ -1,3 +1,4 @@
+import { assetTypeLabel } from './assetClassification'
 import { SourceLink } from './InspectorContext'
 import { ArgusCampaignResult, type CampaignResult } from './ArgusCampaignResult'
 import { EvidenceCard, type Evidence } from './argusShared'
@@ -42,7 +43,6 @@ export type Answer = {
 
 const counts = new Intl.NumberFormat('en-US')
 const groupLabels = { asset: 'Asset', member: 'Reporting member', year: 'Trade year' }
-const assetTypes: Record<string, string> = { ST: 'Stock', CT: 'Crypto', GS: 'Government security', OP: 'Option', ET: 'ETF' }
 
 function ArchiveResult({ analysis, records, totals, onOpen }: {
   analysis: ArchiveAnalysis
@@ -74,7 +74,7 @@ function ArchiveResult({ analysis, records, totals, onOpen }: {
           return <tr key={group.id}>
             <th scope="row"><strong>{group.ticker || group.label}</strong>
               {(group.ticker || group.asset_type_code) && <small>{[group.ticker ? group.label : null,
-                group.asset_type_code && (assetTypes[group.asset_type_code] ?? group.asset_type_code)].filter(Boolean).join(' · ')}</small>}
+                group.asset_type_code && assetTypeLabel(group.asset_type_code)].filter(Boolean).join(' · ')}</small>}
             </th>
             <td>{counts.format(group.rows)}</td>
             {analysis.group_by !== 'member' && <td>{counts.format(group.reporters)}</td>}

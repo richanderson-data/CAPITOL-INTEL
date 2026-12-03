@@ -2,7 +2,7 @@ import {EventResearch} from './EventResearch'
 import { ReviewRadar } from './ReviewRadar'
 import { researchRouteIssue } from './researchRoutes'
 import { savedOffset } from './savedResearch'
-import { assetClasses, classifyAsset, houseAssetCodes, type AssetClass } from './assetClassification'
+import { assetClasses, assetTypeLabel, classifyAsset, houseAssetCodes, type AssetClass } from './assetClassification'
 import './asset-classification.css'
 import { ArgusAssistant } from './ArgusAssistant'
 import type { NetworkSubject } from './networkIdentity'
@@ -473,7 +473,7 @@ export default function App() {
                       {selectedAsset.annotation.source && <> · <a className="asset-code-link" href={selectedAsset.annotation.source} target="_blank" rel="noreferrer">Label source ↗</a></>}
                     </dd></div>}
                     <div><dt>House code (as filed)</dt><dd>
-                      <a className="asset-code-link" href={houseAssetCodes} target="_blank" rel="noreferrer">{selected.asset_type_code} ↗</a>
+                      <a className="asset-code-link" href={houseAssetCodes} target="_blank" rel="noreferrer">{assetTypeLabel(selected.asset_type_code)} ↗</a>
                     </dd></div>
                   </dl>
                   {(selected.description || selected.comments) && <div className="filing-notes"><div className="section-eyebrow">FILING NOTES</div>{selected.description && <p>{selected.description}</p>}{selected.comments && <p>{selected.comments}</p>}</div>}

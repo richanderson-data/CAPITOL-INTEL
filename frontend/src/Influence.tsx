@@ -1,5 +1,5 @@
 import { SourceLink, useInspector } from './InspectorContext'
-import type { OrganizationIdentity } from './inspectorModel'
+import { groupOrganizationRecords, type OrganizationIdentity } from './inspectorModel'
 import { useEffect, useState } from 'react'
 import { request } from './argusShared'
 import { memberDirectory } from './memberDirectory'
@@ -101,10 +101,12 @@ export function Influence({ embedded = false, suppliedSnapshot = null, member = 
           {' '}{member ? 'Groups below are linked to the selected member.' : 'This is the highest documented reach under these filters.'}</p>
         <p>{ranked.filter(group => group.rank === 1).length > 1 && `${ranked.filter(group => group.rank === 1).length} groups share this rank. `}
           {ranked.length.toLocaleString()} groups have matching records. Open any group for names, dates, amounts, and original filings.</p>
-        <ul>{ranked[0].records.slice(0, 3).map(row => <li key={`${row.member}|${row.date}|${row.relation}`}>
-          <strong>{snapshot?.members?.[row.member]?.name ?? memberDirectory[row.member]?.name ?? row.member}</strong>
-          {' · '}{row.relation}{' · '}{currency.format(row.amount)}{' · '}{row.date}{' · '}
-          <SourceLink source={{title:`${ranked[0].name} · ${row.relation}`,url:row.url,kind:labels[ranked[0].kind],eventDate:row.date}}>Inspect filing ↗</SourceLink>
+        <ul>{groupOrganizationRecords(organization(ranked[0]).records??[]).slice(0,3).map(person=><li key={person.key}>
+          <strong>{person.member.name}</strong>{' · '}{person.records.length} selected source {person.records.length===1?'entry':'entries'}
+          <details><summary>View dated records</summary>{person.records.map((row,index)=><p key={`${row.url}:${index}`}>
+            {row.relation}{' · '}{row.amount===undefined?'Amount not supplied':currency.format(row.amount)}{' · '}{row.date}{' · '}
+            <SourceLink source={{title:`${ranked[0].name} · ${row.relation}`,url:row.url,kind:labels[ranked[0].kind],eventDate:row.date}}>Inspect filing ↗</SourceLink>
+          </p>)}</details>
         </li>)}</ul>
         <p>Amounts shown are individual reported entries. Reach counts candidates with source records.</p>
       </section>}

@@ -53,3 +53,12 @@ Six features are log lower/upper disclosed bounds, disclosure delay, earlier kno
 Cost defaults to an assumed 20 basis points round trip, adjustable from 0–500. A flat equal-capital cost is applied to both stock and benchmark; excess return therefore stays unchanged. Gross and net levels remain visible. Event-return standard deviation, loss rate, fifth percentile and worst event describe overlapping event outcomes, not portfolio risk. No Sharpe/drawdown, investment recommendation or strategy-profitability claim is made. Spread changes, market impact, taxes, implementation latency, selection bias and multiple-comparison risk are not fully modeled.
 
 Existing legacy studies retain their original results and methodology. Their evenly spaced retrospective sampling and later amendments are identified; they are not relabeled as historical-version-correct experiments.
+
+
+## Possible repeated disclosures and organization display
+
+The event browser groups possible repeated disclosures across different filings only when member ID, reported owner and raw owner code, action/partial-sale status, trade date, exact asset label, ticker, asset type and both amount bounds match. Missing dates or bounds do not qualify. If matching rows occur more than once within a filing, that candidate set stays separate to avoid hiding legitimate repeated trades. Unknown ownership remains unknown and is explicitly cautioned. These are presentation groups, not verified economic-event merges.
+
+Grouping uses active versions available at the selected cutoff and only records matching the current filters. Pagination counts displayed groups; the event count, asset-label counts, scores, laboratory studies and CSV rows retain individual upstream event identities. CSV exports add possible-repeat group IDs and filing counts for the selection. Event-to-THREAD evidence carries a possible-repeat warning without replacing source coordinates. No later filing or amendment is used to group an earlier historical selection.
+
+Organization panels and ranking previews show one person per supplied FEC candidate ID (or Bioguide ID, otherwise exact reported name plus district), with expandable dated source entries. Unresolved names without identifiers or districts remain separate. The leaderboard still counts distinct covered candidate keys. Saved entries are selected examples, not a complete contribution ledger, and are not summed into donation totals.

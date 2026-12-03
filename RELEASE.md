@@ -48,12 +48,21 @@ python3 tools/manage.py serve --setup
 PYTHONPATH=backend .venv/bin/python -m pytest backend/tests tools/tests -q
 node --test tools/tests/*.test.mjs
 npm --prefix frontend run build
-python3 tools/manage.py bundle --output /tmp/CAPITOL-INTEL-v1.0.1.zip
-python3 tools/manage.py bundle --output /tmp/CAPITOL-INTEL-v1.0.1-demo.zip --include-demo-pdfs
+python3 tools/manage.py bundle --output /tmp/CAPITOL-INTEL-v1.0.2.zip
+python3 tools/manage.py bundle --output /tmp/CAPITOL-INTEL-v1.0.2-demo.zip --include-demo-pdfs
 ```
 
-Every package contains a file-level SHA-256 manifest. Fixed entry times/order produce the same bytes for unchanged inputs on the same Python/zlib toolchain. Old milestone and Suspicious Factor ZIPs are historical builds, superseded by v1.0.1. GitHub source downloads need a frontend build; use the attached release ZIP for its prebuilt interface.
+Every package contains a file-level SHA-256 manifest. Fixed entry times/order produce the same bytes for unchanged inputs on the same Python/zlib toolchain. Old milestone and Suspicious Factor ZIPs are historical builds, superseded by v1.0.2. GitHub source downloads need a frontend build; use the attached release ZIP for its prebuilt interface.
 
 ## Packaging update 1.0.1
 
 This update keeps the standard MIT grant in LICENSE and the separate third-party data terms in DATA_NOTICE.md. Application code, public snapshots and compiled interface are unchanged from the verified 1.0.0 release.
+
+
+## Usability update 1.0.2
+
+Organization panels and ranking previews group each candidate's dated source entries under one name without changing distinct-candidate reach. Reconciled events group possible repeated disclosures across filings for display while preserving source identities, availability, individual analytical observations and annotated CSV rows. Uncertain repeats remain a limitation rather than confirmed merges.
+
+Readable asset-type names follow the official House definitions in event filters, cards, details and ARGUS summaries. ET correctly denotes exchange-traded notes. Missing and unknown classifications remain explicit. Original codes and datasets are preserved.
+
+Validation: 148 backend/packaging checks and 21 interface checks, plus the interface build. Live checks verified the Shreve JP Morgan group, separate Prudential products, historical cutoffs, Pelosi's dated contribution records and the readable annuity filter. Personal local research databases and recovery backups are excluded from source and release ZIPs.
